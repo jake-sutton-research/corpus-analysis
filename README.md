@@ -1,234 +1,376 @@
-# Corpus Analysis of Resident Advisor Reviews
+# Gender and Evaluative Language in Electronic-Music Criticism: A Corpus Analysis of Resident Advisor Reviews
 
-Computational-linguistics research code for measuring how favourably Resident Advisor (RA) electronic-music reviews
-(2002–2024) describe their subject, and for comparing that favourability across author gender and artist gender
-(FLINTA / cisgender men), over time.
+A corpus-linguistics pipeline that collects two decades of Resident Advisor reviews, builds a domain-specific sentiment lexicon, scores every review with a customised VADER analyser calibrated against human judgements, and tests whether favourability differs by the gender of the author and of the artist.
 
-The project builds a domain-specific sentiment lexicon, scores every review with a customised VADER analyser,
-calibrates the scores against 300 human-scored reviews, and runs group statistics on the result.
+## Overview
 
-This repository is a **non-destructive reorganisation** of the original 20-script project. Every script, experiment,
-data file and committed result of the original is still here; `docs/migration_guide.md` says where each one went.
-Statements about behaviour in this README describe what the code does and what was measured when it was run;
-they are not claims about the research findings.
+This project investigates how favourably electronic-music reviews describe their subjects, and whether that favourability varies with who is writing and who is being written about.
 
-## Contents
+The corpus consists of 20,053 reviews published by Resident Advisor (RA) between 2002 and 2024. Rather than applying an off-the-shelf sentiment tool, the system adapts one to the register of music criticism: it mines the vocabulary of the corpus, re-scores that vocabulary in context, and changes how sentences, quotations and paragraphs contribute to a review's overall score. The resulting scores are compared with 300 reviews scored by human annotators and then analysed statistically across four author-to-artist groups (cisgender men and FLINTA authors writing about cisgender men and FLINTA artists).
 
-- [Pipeline](#pipeline)
-- [Repository layout](#repository-layout)
-- [Installation](#installation)
-- [Running](#running)
-- [The sentiment analyser](#the-sentiment-analyser)
-- [Lexicon construction](#lexicon-construction)
-- [Corpus analysis](#corpus-analysis)
-- [Calibration and regression experiments](#calibration-and-regression-experiments)
-- [Statistical evaluation](#statistical-evaluation)
-- [Corrected and original behaviour](#corrected-and-original-behaviour)
-- [Tests](#tests)
-- [Known limitations](#known-limitations)
+The repository has been reorganised from the original 20 scripts into a package without removing anything: every script, experiment, data file and stored result is still present, and the original behaviour of the code remains reproducible exactly.
 
-## Pipeline
+## Key Results
 
-```text
-1 collection   review_scraper.py            RA pages            -> data/raw/reviews/*.txt
-2 annotation   review_labeller.py (GPT-4o)  reviews             -> data/cache/label_cache.json, data/processed/gendered_reviews/
-3 corpus       corpus_miner.py              labels + reviews    -> data/processed/corpus_cache.json, corpus_mining.json
-4 lexicon      lexicon_builder.py (GPT-4o)  mined lemmas        -> data/lexicon/lexicon_cache.json, vader_custom_lexicon.txt
-               lexicon_checker.py, restore_modifiers.py
-               subject_noun_classifier.py (GPT-4o)              -> data/lexicon/subject_nouns.json
-               coverage_tester.py                               (coverage report)
-5 sentiment    corpus_analysis.sentiment.score_corpus           -> data/processed/ra_sentiment.csv
-6 sampling     regression_sampler.py                            -> data/processed/sampled_regression_texts/ (300 reviews)
-               human scoring (0-10)                             -> data/processed/gold_sampled_regression_texts/
-7 calibration  review_analyser.py (tune), experiments/*         -> data/config/globals.json, constants in score_review()
-8 evaluation   quick_eval, baseline_vader, ra_analysis_runner.py -> results/reports/
-```
+### Agreement with human scores
 
-Steps 1, 2 and 4 contact external services and are not repeatable exactly (web pages change; the language model
-answers vary). Their outputs as used in the study are stored in `data/`.
+Measured on the 300 human-scored reviews, original behaviour and stored parameters. These are the same reviews the parameters were tuned on, so the figures are in-sample.
 
-## Repository layout
-
-```text
-src/corpus_analysis/
-  paths.py            every file location, with its original location
-  config.py           switches between corrected and original behaviour
-  collection/         scraper
-  annotation/         gender_labeller, sample_scorer
-  corpus/             miner, regression_sampler
-  lexicon/            builder, checker, restore_modifiers, subject_noun_classifier
-  sentiment/          settings, loaders, quotes, custom_vader, score_corpus
-  calibration/        tuning (Optuna), monotone_calibrator
-  evaluation/         quick_eval, baseline_vader, coverage, sample_lexicon_coverage,
-                      stats_helpers, part_a_spearman, part_b_group_analysis, runner
-  visualisation/      pred_vs_gold, part_c_figures
-  utils/              env (credential loading)
-experiments/
-  calibration/        fishers_weighting, eval_sents_bias_families, final_calibration
-  regression/         magnitude_regression, tail_regression, error_regression
-  exploratory/        stat_tester (historical version of Parts A and B)
-data/                 raw/, processed/, lexicon/, config/, cache/, samples/
-results/
-  original_run/       the outputs committed with the original project; never written to
-  reports/            default output folder of new runs
-tests/                preservation tests, tests of the corrections, reference outputs from the original code
-docs/                 inventory, feature checklist, findings, fixes, architecture, migration guide, stage reports
-*.py (root)           entry points with the ORIGINAL script names; each runs the moved code
-```
-
-## Installation
-
-Python 3.11 or newer. The versions in `pyproject.toml` are the ones under which the reference outputs were captured
-and under which the committed Part B tables were reproduced to 12 decimal places.
-
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -e ".[test]"
-python -m spacy download en_core_web_sm          # model version 3.8.0 was used
-python -c "import nltk; nltk.download('punkt_tab'); nltk.download('vader_lexicon')"
-cp .env.example .env                             # only needed for the four OpenAI-backed scripts
-```
-
-pandas must stay on 2.x: with pandas 3 one step of Part C failed in the original code (corrected here, see F13,
-but untested on pandas 3 beyond that step).
-
-`OPENAI_API_KEY` is read from the environment or from `.env`. No key is stored in the code.
-
-## Running
-
-Run everything from the repository root; file locations are relative to it.
-
-| Task | Command |
-|---|---|
-| Score the corpus (overwrites `data/processed/ra_sentiment.csv`) | `python -m corpus_analysis.sentiment.score_corpus` |
-| Evaluate against the 300 human scores | `python -m corpus_analysis.evaluation.quick_eval` |
-| Standard-VADER baseline | `python -m corpus_analysis.evaluation.baseline_vader` |
-| Tune parameters (200 trials; overwrites `data/config/globals.json`), then evaluate | `python review_analyser.py` |
-| Group statistics and figures | `python ra_analysis_runner.py --run A B C --plots` |
-| Calibration / regression experiments | `python fishers_weighting.py --help`, `magnitude_regression.py`, `error_regression.py`, `tail_regression.py`, `plot_eval_sents_vs_human_scores.py` |
-| Coverage reports | `python coverage_tester.py`, `python sample_lemma_counter.py` |
-| Earlier data steps | `python review_scraper.py`, `review_labeller.py`, `corpus_miner.py`, `lexicon_builder.py`, `lexicon_checker.py`, `restore_modifiers.py`, `subject_noun_classifier.py`, `regression_sampler.py`, `sample_analyser.py` |
-
-Scripts that write into `data/` overwrite the stored outputs of the study. Work on a copy if you want to keep them.
-
-## The sentiment analyser
-
-`corpus_analysis.sentiment.custom_vader.CustomVADER` extends `vaderSentiment.SentimentIntensityAnalyzer`.
-
-1. **Tokens.** Each review is parsed with spaCy (`en_core_web_sm`). Tokens are looked up as `lemma_pos`
-   (for example `brilliant_adj`), so the same word can carry different scores as different parts of speech.
-   A fixed set of function words and all negators are kept in raw form for VADER's idiom rules.
-2. **Lexicon.** Scores come from `data/lexicon/lexicon_cache.json` (14,762 rows), clipped to ±4, then scaled by
-   `POS_TOKEN_SCALAR` / `NEG_TOKEN_SCALAR` and shifted by `POS_TOKEN_ADJ` / `NEG_TOKEN_ADJ`.
-3. **Modifiers.** VADER's intensifier list is re-keyed to `lemma_pos`; lexicon rows marked `intensifier`,
-   `attenuator` or `negator` extend it. Increments are `B_INCR`, `B_DECR`; negation multiplies by `N_SCALAR`.
-4. **Quotations.** `sentiment.quotes.find_outer_quotes` finds quoted spans (ten quote styles, with guards for
-   apostrophes, elisions, decades, inch marks and HTML). Each quote is typed as title, single word, short phrase
-   or passage. Title quotes are left out of scoring and boost the sentence; the other types are down-weighted.
-5. **Sentence score.** Positive, negative and neutral proportions come from VADER; the compound is
-   `tanh(COMPOUND_ALPHA · (ln((pos + 1e-6) / (NEGATIVE_WEIGHT·neg + NEUTRAL_WEIGHT·neu + 1e-6)) + BIAS))`.
-6. **Sentence weight.** Token count × artist/title name-mention boost × subject-noun boost (nouns in subject,
-   attribute, object or root position, weighted by `data/lexicon/subject_nouns.json`) × title-quote boost
-   × position in the paragraph (first / last sentence).
-7. **Aggregation.** Weighted mean per paragraph, then across paragraphs weighted by position in the review
-   (first / last non-neutral paragraph). `eval_sents` counts the sentences that carried sentiment.
-8. **Calibration chain** (fixed constants inside `score_review`): Fisher-z weighting by `eval_sents`
-   (k = 0.30, m = 13.5, a = 2.425), magnitude correction (p = 0.66, a = 0.66, β = 0), then a three-segment cubic
-   scale calibration.
-
-The 25 tunable parameters, their built-in defaults and the tuned values in `data/config/globals.json` are listed in
-`docs/inventory.md`, section 6.
-
-## Lexicon construction
-
-`corpus_miner.py` collects every adjective, adverb, noun, verb and subject noun that appears in reviews of both
-artist groups, with example sentences. `lexicon_builder.py` sends each lemma with ten examples and its default VADER
-score to GPT-4o (temperature 0.4), which returns a new score, an action, a rationale, a confidence, an ambivalence
-flag and a modifier type. `lexicon_checker.py` prints flags for suspect rows; `restore_modifiers.py` copies modifier
-labels between the two lexicon files; `subject_noun_classifier.py` assigns each subject noun one of four weights.
-No agreement check of these model-produced labels against human judgement is present in the repository.
-
-## Corpus analysis
-
-Cleaning (HTML removal, NLTK sentence splitting, sentences must end in `.`, `!` or `?`), year × group balancing by
-random down-sampling, spaCy lemmatisation and part-of-speech tagging, subject-noun detection by dependency label,
-lexical frequency counts by review, and coverage reports. `regression_sampler.py` selects reviews for human scoring
-by group × period × sentiment band with weights for token influence, uncertainty and rare tokens.
-
-## Calibration and regression experiments
-
-All are kept; labels follow the evidence in the code (`docs/architecture.md`).
-
-| Script | Status | What it explores |
-|---|---|---|
-| `calibration/tuning.py` (`tune`) | main | Optuna search over the analyser parameters, multi- or single-objective |
-| `experiments/calibration/fishers_weighting.py` | experimental, source of constants in use | Fisher-z weighting by `eval_sents` |
-| `experiments/regression/magnitude_regression.py` | experimental, source of constants in use | signed power, z-gain, convex blend |
-| `experiments/regression/error_regression.py` | alternative | ten warp families with affine fit |
-| `experiments/regression/tail_regression.py` | alternative | joint centre boost + asymmetric tail with symmetry penalty |
-| `experiments/calibration/eval_sents_bias_families.py` | alternative | Fisher weighting against five bias families |
-| `experiments/calibration/final_calibration.py` | alternative, not called | seven-segment piecewise calibration |
-| `calibration/monotone_calibrator.py` (`calibration`) | alternative, not runnable as committed | isotonic / PCHIP calibrator |
-| `evaluation/baseline_vader.py` | baseline | unmodified VADER |
-
-## Statistical evaluation
-
-`ra_analysis_runner.py`:
-
-- **Part A** — Spearman correlation between human scores and model scores on the 300 reviews.
-- **Part B** — four cells (author gender → artist gender): descriptives; Welch t-test, Mann–Whitney U, Cohen's d,
-  Hedges' g with Benjamini–Hochberg adjustment; two-way ANOVA and Tukey HSD; yearly trends; OLS with HC3 errors;
-  Kolmogorov–Smirnov and Levene tests; favourability threshold, proportions and odds ratios.
-- **Part C** — 20 figure steps (rolling means, distributions, gap over time with bootstrap intervals, favourable
-  share and log odds ratios, heat map, ridge and ECDF plots, within-author paired differences with Wilcoxon,
-  mixed-effects model, marginal effects, quantile trends, extremes, sample composition, partial residuals,
-  adjusted shares from a binomial GLM).
-
-Measured when the code was run during the restructuring (original behaviour, committed parameters, the same 300
-reviews that were used for tuning and calibration, so these are in-sample figures):
-
-| | Spearman | Kendall τ-b | Pearson | RMSE | MAE |
+| Analyser | Spearman | Kendall τ-b | Pearson | RMSE | MAE |
 |---|---|---|---|---|---|
-| Custom analyser (`quick_eval`) | 0.400 | 0.293 | 0.408 | 0.370 | 0.302 |
-| Standard VADER (`baseline_vader`) | 0.241 | 0.169 | 0.102 | 0.705 | 0.630 |
+| Customised analyser | 0.400 | 0.293 | 0.408 | 0.370 | 0.302 |
+| Standard VADER | 0.241 | 0.169 | 0.102 | 0.705 | 0.630 |
 
-## Corrected and original behaviour
+### Favourability by group
 
-The audit found defects in the original code (`docs/findings.md`). They were first preserved exactly and verified,
-then corrected (`docs/fixes.md`, F1–F21). The corrected behaviour is the default. The original is one switch away:
+Taken from the stored results of the original run (`results/original_run/part_B/`), covering the 12,875 reviews with a gender label for both author and artist.
 
-```bash
-CORPUS_ANALYSIS_LEGACY=1 python -m corpus_analysis.evaluation.quick_eval        # original behaviour, bit for bit
-CORPUS_ANALYSIS_DISABLE_FIXES=F1,F3 python -m corpus_analysis.evaluation.quick_eval   # selected corrections off
+| Author → Artist | Reviews | Mean score | Median score |
+|---|---|---|---|
+| Cisgender man → Cisgender man | 10,202 | 0.064 | 0.078 |
+| Cisgender man → FLINTA | 1,254 | 0.094 | 0.099 |
+| FLINTA → Cisgender man | 994 | 0.098 | 0.108 |
+| FLINTA → FLINTA | 425 | 0.135 | 0.128 |
+
+The stored pairwise tests report small standardised differences between these groups (Cohen's d of about 0.18 to 0.22 on the overall score for the first three comparisons in the stored table). The full tables, including Welch t-tests, Mann–Whitney U tests and adjusted p-values, are in the same folder.
+
+### Re-tuning check
+
+After a set of defects in the analyser was corrected, the parameters were re-tuned and compared with the original on reviews the tuner had not seen (5-fold, three seeds).
+
+| Configuration | Spearman | Kendall τ-b | RMSE |
+|---|---|---|---|
+| Original behaviour, stored parameters | 0.400 | 0.293 | 0.370 |
+| Corrected, stored parameters | 0.392 | 0.288 | 0.370 |
+| Corrected, re-tuned (unseen reviews) | 0.411 | 0.301 | 0.310 |
+| Original, re-tuned (unseen reviews) | 0.418 | 0.303 | 0.309 |
+
+The difference in Kendall τ-b between the corrected, re-tuned analyser and the original was +0.008 (95% interval −0.034 to +0.047), which is within chance. The corpus was therefore not re-scored and the stored parameters were kept (`docs/retune_report.md`).
+
+These results come from a single corpus, one publication, and a 300-review human-scored sample. The agreement between the analyser and human scores is moderate, and the group differences should be read with that measurement quality in mind.
+
+## Research Question
+
+Do Resident Advisor reviews differ in favourability according to the gender of the reviewer and of the artist reviewed, and can a lexicon-based sentiment analyser adapted to music criticism measure that favourability well enough to tell?
+
+The project investigates three related ideas:
+
+- **Domain adaptation of a sentiment lexicon:** Can re-scoring a corpus's own vocabulary, by part of speech and in context, bring a general-purpose analyser closer to human judgements of music reviews?
+- **Structure-aware scoring:** Does weighting sentences by what they are about (the artist, the release, the grammatical subject), by quotation type and by position in the review improve on a flat average?
+- **Group comparison over time:** Do the four author-to-artist groups differ in favourability, and do those differences change between 2002 and 2024?
+
+## System Architecture
+
+The system consists of six principal stages:
+
+1. Corpus collection.
+2. Gender annotation.
+3. Corpus mining and lexicon construction.
+4. Sentiment scoring.
+5. Sampling, human scoring and calibration.
+6. Statistical evaluation.
+
+```text
+        Resident Advisor review pages
+                    |
+                    v
+           review_scraper.py
+                    |
+                    v
+       20,053 review texts (2002-2024)
+                    |
+                    v
+           review_labeller.py
+                    |
+                    v
+     Author and artist gender labels
+                    |
+                    v
+            corpus_miner.py
+                    |
+                    v
+   Balanced corpus + mined vocabulary
+                    |
+                    v
+           lexicon_builder.py
+                    |
+                    v
+     Domain-specific sentiment lexicon
+                    |
+                    v
+   sentiment/custom_vader + score_corpus
+                    |
+                    v
+          Review-level scores  <------------------+
+                    |                             |
+                    v                             |
+         regression_sampler.py                    |
+                    |                             |
+                    v                             |
+      300 reviews scored by humans                |
+                    |                             |
+                    v                             |
+     Tuning and calibration experiments ----------+
+                    |
+                    v
+          ra_analysis_runner.py
+                    |
+                    v
+   Agreement, group statistics, figures
 ```
 
-**Important.** The stored score file `data/processed/ra_sentiment.csv`, the tuned parameters and the calibration
-constants were all produced with the original behaviour, and they have been kept. The corrections that change scores
-are F1 (negation and intensifiers), F2 (title-case threshold), F3, F17 and F18 (name matching and the separator line
-in the human-scored files). With the committed parameters the corrected analyser agrees with the human scores
-slightly less well than the original (Spearman 0.392 against 0.400).
+### 1. Corpus Collection
 
-A full re-tuning with the corrections on was compared against the 300 human scores on 15 December 2026
-(`docs/retune_report.md`). Agreement on reviews the tuner had not seen was not demonstrably better than the
-original (Kendall +0.008, 95% interval −0.034 to +0.047), so the corpus was **not** re-scored and no parameters
-were replaced.
+**Implementation:** `review_scraper.py` → `src/corpus_analysis/collection/scraper.py`
 
-Optional: `CORPUS_ANALYSIS_SEED=<integer>` makes the scraper's and miner's random sampling repeatable (F20).
+The first stage gathers review pages from Resident Advisor and stores each review as a text file with its date, author, artist and title.
 
-## Tests
+Key features include:
 
-```bash
-pytest -m "not slow"     # about 4 minutes
-pytest                   # adds the five experiment runs, corpus mining and coverage: about 25 minutes
+- Sampling of review pages within each year.
+- Extraction of review text and metadata.
+- One file per review, named by date, artist and title.
+
+The collected corpus is stored in `data/raw/reviews/`. Because the source pages can change, this stage cannot be repeated exactly; the stored files are the corpus used in the study.
+
+### 2. Gender Annotation
+
+**Implementation:** `review_labeller.py` → `src/corpus_analysis/annotation/gender_labeller.py`
+
+The second stage assigns a gender category to each review's author and artist using GPT-4o, and files the reviews into the four author-to-artist groups.
+
+Labels are cached (`data/cache/label_cache.json`) so the stage can be resumed, and the grouped reviews are written to `data/processed/gendered_reviews/`.
+
+No check of these labels against human judgement is recorded in the repository.
+
+### 3. Corpus Mining and Lexicon Construction
+
+**Implementation:** `corpus_miner.py`, `lexicon_builder.py`, `subject_noun_classifier.py`, `lexicon_checker.py`, `restore_modifiers.py`, `coverage_tester.py`
+
+The third stage turns the corpus into a vocabulary and then into a sentiment lexicon.
+
+Mining cleans each review, balances the groups by year through random down-sampling, lemmatises and tags the text with spaCy, and collects every adjective, adverb, noun, verb and subject noun with example sentences.
+
+Each lemma is then sent to GPT-4o with ten example sentences and its default VADER score. The model returns:
+
+- A revised score.
+- An action (keep or update).
+- A rationale and a confidence.
+- An ambivalence flag.
+- A modifier type (intensifier, attenuator or negator) where relevant.
+
+Subject nouns are separately classified into four weights according to how directly they refer to the music under review.
+
+The result is a lexicon of 14,762 entries keyed by lemma and part of speech, so that the same word can carry different scores in different grammatical roles.
+
+### 4. Sentiment Scoring
+
+**Implementation:** `src/corpus_analysis/sentiment/` (`custom_vader.py`, `quotes.py`, `loaders.py`, `settings.py`, `score_corpus.py`)
+
+The fourth stage scores every review with an analyser that extends VADER.
+
+Rather than averaging word scores across a whole review, the system scores each sentence and then weights sentences and paragraphs by their role in the review.
+
+Key features include:
+
+- Lookup by lemma and part of speech rather than surface form.
+- Intensifiers, attenuators and negators drawn from the lexicon as well as from VADER.
+- Detection of quoted spans in ten quotation styles, with separate handling for titles, single words, short phrases and longer passages.
+- A sentence score based on the log ratio of positive to negative and neutral proportions.
+- Sentence weights for mentions of the artist or title, for subject nouns, for title quotations and for position in the paragraph.
+- Paragraph weights for position in the review.
+- A count of sentiment-bearing sentences (`eval_sents`) used in later calibration.
+
+The analyser has 25 tunable parameters, stored in `data/config/globals.json`.
+
+### 5. Sampling, Human Scoring and Calibration
+
+**Implementation:** `regression_sampler.py`, `review_analyser.py` (tuning), `experiments/calibration/`, `experiments/regression/`
+
+The fifth stage ties the analyser to human judgement.
+
+A stratified sample of 300 reviews was drawn across group, period and sentiment band, with weights favouring reviews that are informative about the lexicon. These were scored from 0 to 10 by human annotators.
+
+The parameters were then tuned against those scores with Optuna, and a chain of corrections was derived from a series of experiments:
+
+- Fisher-z weighting by the number of sentiment-bearing sentences.
+- A magnitude correction.
+- A piecewise scale calibration.
+
+The alternative approaches that were explored and not adopted (ten warp families, tail-asymmetry models, bias families, an isotonic calibrator) are kept in the repository as experiments.
+
+### 6. Statistical Evaluation
+
+**Implementation:** `ra_analysis_runner.py` → `src/corpus_analysis/evaluation/` and `visualisation/`
+
+The final stage evaluates the analyser and compares the groups.
+
+- **Part A** measures rank agreement between analyser and human scores.
+- **Part B** compares the four groups: descriptives, Welch t-tests, Mann–Whitney U, effect sizes with Benjamini–Hochberg adjustment, two-way ANOVA with Tukey HSD, yearly trends, regression with robust errors, distribution tests, and a favourability threshold with odds ratios.
+- **Part C** produces twenty figures, including rolling means, the gap over time with bootstrap intervals, within-author paired differences, a mixed-effects model and quantile trends.
+
+## Technical Implementation
+
+| Component | Purpose |
+|---|---|
+| spaCy lemmatisation and tagging | Looks words up by lemma and part of speech |
+| Year-by-group balancing | Keeps mined vocabulary from being dominated by the largest group |
+| Context-based lexicon re-scoring | Adapts general sentiment scores to the vocabulary of music criticism |
+| Quotation detection and typing | Stops titles and quoted material from being scored as the reviewer's own view |
+| Subject-noun and name weighting | Gives more weight to sentences about the release and the artist |
+| Positional weighting | Reflects the role of opening and closing sentences and paragraphs |
+| Stratified sampling for human scoring | Covers groups, periods and sentiment bands in the scored sample |
+| Optuna parameter search | Tunes the analyser against human scores |
+| Calibration chain | Corrects for review length and compresses or stretches the score scale |
+| Group statistics and figures | Tests and visualises differences between author-to-artist groups |
+| Switchable corrections | Keeps the original behaviour reproducible alongside the corrected code |
+| Preservation tests | Compare current outputs with outputs captured from the original scripts |
+
+The implementation is in Python. Code lives in the `corpus_analysis` package, with the original script names kept as entry points in the repository root. File locations are defined once in `paths.py`.
+
+## Research Motivation
+
+A central difficulty in studying evaluation in criticism at scale is that general-purpose sentiment tools are built for other kinds of text.
+
+Music reviews use vocabulary whose evaluative meaning depends on the genre and the context: a word that is negative in everyday use may be praise when applied to a bassline. Reviews also quote track titles and other people's words, discuss artists' earlier work, and place their verdicts in particular parts of the text. A tool that averages word scores over the whole review treats all of this alike.
+
+This project explores an alternative: building the lexicon from the corpus itself, scoring in a way that follows the structure of a review, and checking the result against human readers before using it to compare groups.
+
+The underlying motivation is to ask a question about gender and critical reception with a measurement that has been adapted to, and tested on, the material it is applied to.
+
+## Limitations and Future Work
+
+### In-sample evaluation
+
+The parameters, the calibration constants and the favourability threshold were all fitted on the same 300 reviews that are used to report agreement. The re-tuning check on unseen reviews gives a more cautious estimate (Spearman about 0.41).
+
+### Measurement quality
+
+Agreement with human scores is moderate. Group differences smaller than the analyser's error on individual reviews rest on averaging over many reviews, and may reflect systematic features of the analyser as well as of the reviews.
+
+### Unvalidated annotation
+
+Gender labels and lexicon scores were produced by a language model. The repository contains no recorded check of either against human judgement, and no record of how many annotators scored the 300 reviews or how far they agreed.
+
+### Reproducibility of early stages
+
+Collection, annotation and lexicon construction depend on web pages and on a language model, and the original sampling was unseeded. Their stored outputs are the study's data; re-running them will not give identical results.
+
+### Stored scores and current code
+
+The stored score file was produced before the last calibration step was added to the code, and before the corrections described in `docs/fixes.md`. With the corrections on, negation and intensifiers take effect, but agreement with human scores is not measurably better, and after re-tuning fewer of the clearly negative reviews are identified (10 of 18 against 14 of 18).
+
+### Group sizes
+
+The four groups are very unequal (10,202 reviews in the largest, 425 in the smallest), which limits what can be said about the smaller groups, particularly by year.
+
+### Proposed experimental work
+
+Future work could include:
+
+- Scoring a second, held-out set of reviews by several annotators and reporting their agreement.
+- Validating a sample of the gender labels and lexicon scores by hand.
+- Evaluating the contribution of each component (lexicon, quotation handling, weighting, calibration) separately.
+- Comparing the analyser with a fine-tuned or prompted language model on the same human-scored reviews.
+- Investigating why the corrected negation handling lowers recall on negative reviews.
+- Extending the analysis to other publications to test whether the patterns are specific to Resident Advisor.
+
+## Repository Structure
+
+```text
+corpus-analysis/
+├── src/corpus_analysis/
+│   ├── collection/          scraper
+│   ├── annotation/          gender labels, model-based sample scorer
+│   ├── corpus/              miner, sampler
+│   ├── lexicon/             builder, checker, modifier restore, subject nouns
+│   ├── sentiment/           analyser, quotation handling, corpus scoring
+│   ├── calibration/         tuning, monotone calibrator
+│   ├── evaluation/          agreement, baseline, coverage, Parts A and B
+│   ├── visualisation/       Part C figures, predicted-against-human plot
+│   ├── utils/               credentials, optional seed
+│   ├── config.py            switches between corrected and original behaviour
+│   └── paths.py             every file location
+├── experiments/
+│   ├── calibration/         Fisher weighting, bias families, re-tuning comparison
+│   ├── regression/          magnitude, tail and error regressions
+│   └── exploratory/         earlier version of the statistics
+├── data/
+│   ├── raw/reviews/         20,053 review texts
+│   ├── processed/           labelled groups, mined corpus, scores, human-scored sample
+│   ├── lexicon/             lexicon and subject-noun weights
+│   ├── config/              tuned parameters
+│   └── cache/
+├── results/
+│   ├── original_run/        outputs stored with the original project
+│   ├── retune_2026-12-15/   re-tuning comparison
+│   └── reports/             output of new runs
+├── tests/                   preservation tests, correction tests, reference outputs
+├── docs/                    inventory, architecture, findings, fixes, migration guide, reports
+├── review_scraper.py … ra_analysis_runner.py   original script names, kept as entry points
+├── pyproject.toml
+└── README.md
 ```
 
-The preservation tests run the code with `CORPUS_ANALYSIS_LEGACY=1` and compare with `tests/baselines/original/`,
-which was captured from the original, unmodified scripts. Numbers must match within 1e-12 and text exactly.
-`tests/test_fixes.py` checks the corrected behaviour. Do not regenerate the baselines from this code.
+`docs/migration_guide.md` lists where each original file went.
 
-## Known limitations
+## Running the Project
 
-See `docs/findings.md` for the full list. In short: parameters, calibration and the favourability threshold are
-fitted on the same 300 reviews used to report agreement; labels and lexicon come from a language model without a
-recorded validation; several steps are not reproducible exactly (unseeded sampling, model temperature); the stored
-score file predates the last calibration step of the current code.
+To run the project:
+
+1. Clone the repository.
+2. Create an environment and install the package (Python 3.11 or newer; pandas must stay on 2.x):
+
+   ```bash
+   python -m venv .venv && source .venv/bin/activate
+   pip install -e ".[test]"
+   python -m spacy download en_core_web_sm
+   python -c "import nltk; nltk.download('punkt_tab'); nltk.download('vader_lexicon')"
+   ```
+
+3. For the four stages that call OpenAI, copy `.env.example` to `.env` and add your key. No key is stored in the code.
+4. Run the stage you need from the repository root:
+
+   | Task | Command |
+   |---|---|
+   | Evaluate against the human scores | `python -m corpus_analysis.evaluation.quick_eval` |
+   | Standard VADER baseline | `python -m corpus_analysis.evaluation.baseline_vader` |
+   | Group statistics and figures | `python ra_analysis_runner.py --run A B C --plots` |
+   | Score the corpus | `python -m corpus_analysis.sentiment.score_corpus` |
+   | Tune the parameters | `python review_analyser.py` |
+   | Calibration and regression experiments | `python fishers_weighting.py --help` and the other experiment scripts |
+   | Earlier data stages | `python review_scraper.py`, `review_labeller.py`, `corpus_miner.py`, `lexicon_builder.py` |
+
+5. Run the checks:
+
+   ```bash
+   pytest -m "not slow"     # about 4 minutes
+   pytest                   # about 25 minutes
+   ```
+
+Scoring, tuning and the earlier data stages overwrite the stored data of the study; work on a copy to keep it.
+
+The corrected behaviour is the default. To reproduce the original exactly, or to turn selected corrections off:
+
+```bash
+CORPUS_ANALYSIS_LEGACY=1 python -m corpus_analysis.evaluation.quick_eval
+CORPUS_ANALYSIS_DISABLE_FIXES=F1,F3 python -m corpus_analysis.evaluation.quick_eval
+```
+
+Each correction (F1–F21) is described in `docs/fixes.md`.
+
+## Project Significance
+
+This project explores the design of a measurement pipeline for evaluative language in a specialised register.
+
+Its central contribution is the integration of corpus-derived lexicon construction, structure-aware sentence weighting, quotation handling, calibration against human scores and group-level statistical testing into a single workflow, applied to more than twenty years of criticism from one publication.
+
+Rather than treating sentiment analysis as the application of a ready-made tool, it approaches measurement as something to be built for the material, tested against human readers, and reported with its limits.
+
+The project provides a foundation for further investigation into gender and critical reception, domain adaptation of lexicon-based sentiment analysis, and the validation of computational measures in the digital humanities.
+
+## Author
+
+**Jake Sutton**
+
+NLP | Computational Linguistics | Digital Humanities
