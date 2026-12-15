@@ -1,0 +1,9 @@
+⚠️ Skipping 2010-01-01_missing_metadata.txt — missing metadata.
+✅ 2002-01-31_jon_cutler_it_s_yours.txt — Artist: Cisgender Man | Author: Cisgender Man
+✅ 2006-09-08_cut_copy_fabriclive_29.txt — Artist: FLINTA | Author: FLINTA
+✅ 2010-02-23_massive_attack_heligoland.txt — Artist: Cisgender Man | Author: FLINTA
+✅ 2012-02-06_shigeto_lineage.txt — Artist: Cisgender Man | Author: Cisgender Man
+✅ 2013-12-19_artist_unknown_bootshonk.txt — Artist: Cisgender Man | Author: Unknown
+✅ 2015-11-27_lotic_agitations.txt — Artist: Unknown | Author: Unknown
+✅ 2018-01-16_tropical_interface_orchid.txt — Artist: Mixed Group | Author: Cisgender Man
+✅ 2020-12-17_cktrl_robyn.txt — Artist: Male Group | Author: Cisgender Man

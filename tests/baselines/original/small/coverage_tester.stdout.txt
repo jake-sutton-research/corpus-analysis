@@ -1,0 +1,24 @@
+REVIEW COVERAGE BY MATCHED-LEMMA THRESHOLD
+≥  1 matched lemmas: 15182 / 15182 (100.0%)
+≥  5 matched lemmas: 15182 / 15182 (100.0%)
+≥ 10 matched lemmas: 15181 / 15182 (100.0%)
+≥ 20 matched lemmas: 15181 / 15182 (100.0%)
+Average matched lemmas/review: 115.39
+
+POS      | Unique Corpus | Unique Mined | % Covered
+------------------------------------------------
+ADJ      |         11708 |         3748 |     32.0%
+ADV      |          3231 |          973 |     30.1%
+NOUN     |         24401 |         7038 |     28.8%
+VERB     |          7960 |         3002 |     37.7%
+
+POS      | Total Tokens | Matched Tokens | % Token Matched
+----------------------------------------------------------
+ADJ      |       470347 |         438285 |           93.2%
+ADV      |       257993 |         224000 |           86.8%
+NOUN     |      1003560 |         941501 |           93.8%
+VERB     |       469887 |         451859 |           96.2%
+
+Shared adj across both genders: 4550
+Shared adv across both genders: 1228
+

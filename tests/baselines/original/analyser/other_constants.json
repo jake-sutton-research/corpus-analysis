@@ -1,0 +1,15 @@
+{
+ "BATCH_SIZE": 32,
+ "CORPUS_PATH": "cache/corpus_cache.json",
+ "GLOBALS_PATH": "cache/globals.json",
+ "LEXICON_PATH": "cache/lexicon_cache.json",
+ "N_PROCESS": 1,
+ "OUTPUT_CSV_PATH": "cache/ra_sentiment.csv",
+ "SPACY_DISABLES": [
+  "ner",
+  "textcat",
+  "entity_ruler"
+ ],
+ "SPACY_MODEL": "en_core_web_sm",
+ "SUBJECTS_PATH": "cache/subject_nouns.json"
+}

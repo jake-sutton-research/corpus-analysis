@@ -1,0 +1,58 @@
+usage: error_regression.py [-h] [--kfold KFOLD] [--seed SEED] [--dense_power]
+                           [--widen_alternates] [--topn TOPN]
+                           [--export EXPORT] [--dmse_pairs DMSE_PAIRS]
+                           [--mag_seed MAG_SEED] [--spread_min SPREAD_MIN]
+                           [--spread_max SPREAD_MAX]
+                           [--spread_target SPREAD_TARGET]
+                           [--spread_lambda SPREAD_LAMBDA]
+                           [--tailgap_lambda TAILGAP_LAMBDA]
+                           [--kpair_min KPAIR_MIN] [--kpair_max KPAIR_MAX]
+                           [--kpair_target KPAIR_TARGET]
+                           [--kpair_lambda KPAIR_LAMBDA] [--w_rmse W_RMSE]
+                           [--w_mae W_MAE] [--w_dmse W_DMSE] [--w_cmse W_CMSE]
+                           [--corr_bonus CORR_BONUS]
+                           [--dump_cv_preds DUMP_CV_PREDS]
+
+Stage 2: Best bounded monotone warp + affine (a>=0) by a composite objective
+[RMSE/MAE + penalties for spread_ratio_abs and k_pair]. R² is reported only.
+
+options:
+  -h, --help            show this help message and exit
+  --kfold KFOLD
+  --seed SEED
+  --dense_power         Denser grid for signed power near 0.30–0.36.
+  --widen_alternates    Widen grids for alternate warp families.
+  --topn TOPN
+  --export EXPORT       Optional JSON export of best model.
+  --dmse_pairs DMSE_PAIRS
+                        Pairs per fold for dmse_mag.
+  --mag_seed MAG_SEED   Seed for magnitude pair sampling.
+  --spread_min SPREAD_MIN
+                        Hard lower bound on spread_ratio_abs (CV mean).
+  --spread_max SPREAD_MAX
+                        Hard upper bound on spread_ratio_abs (CV mean).
+  --spread_target SPREAD_TARGET
+                        Target spread ratio for soft penalty.
+  --spread_lambda SPREAD_LAMBDA
+                        λ weight for squared log spread deviation.
+  --tailgap_lambda TAILGAP_LAMBDA
+                        Weight for | |ErrQ10| - ErrQ90 | in objective (CV
+                        mean).
+  --kpair_min KPAIR_MIN
+                        Hard lower bound on k_pair (CV mean).
+  --kpair_max KPAIR_MAX
+                        Hard upper bound on k_pair (CV mean).
+  --kpair_target KPAIR_TARGET
+                        Target k_pair for soft penalty.
+  --kpair_lambda KPAIR_LAMBDA
+                        λ weight for squared log k_pair deviation.
+  --w_rmse W_RMSE       Weight for RMSE in the objective.
+  --w_mae W_MAE         Weight for MAE in the objective.
+  --w_dmse W_DMSE       Optional weight for dmse_mag in the objective.
+  --w_cmse W_CMSE       Optional weight for cmse_center in the objective.
+  --corr_bonus CORR_BONUS
+                        Subtract corr_bonus*Pearson from objective (tie-
+                        break).
+  --dump_cv_preds DUMP_CV_PREDS
+                        If set, write a CSV of CV predictions for the best
+                        model.

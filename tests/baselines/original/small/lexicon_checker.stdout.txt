@@ -1,0 +1,13 @@
+FILTER: (pretty, ADJ) - non-zero modifier!
+FILTER: (kind, NOUN) - null-scored modifier!
+FILTER: (flatten, VERB) - negatively scored emotion word!
+FILTER: (convoluted, ADJ) - negatively scored emotion word!
+FILTER: (relegate, VERB) - negatively scored emotion word!
+FILTER: (simplistic, ADJ) - negatively scored emotion word!
+FILTER: (hairy, ADJ) - negatively scored emotion word!
+FILTER: (stolid, ADJ) - negatively scored emotion word!
+FILTER: (bloodless, ADJ) - negatively scored emotion word!
+FILTER: (downer, NOUN) - negatively scored emotion word!
+FILTER: (expressionless, NOUN) - negatively scored emotion word!
+FILTER: (depress, VERB) - negatively scored emotion word!
+Filtered JSON written to cache/lexicon_cache.json with 14762 entries.

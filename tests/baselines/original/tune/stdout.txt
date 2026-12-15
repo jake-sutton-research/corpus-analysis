@@ -1,0 +1,61 @@
+
+🏆 Selection (top 3 shown):
+  τ=0.299  RMSE=0.295  SignR=0.599  tie=0.000
+  τ=0.292  RMSE=0.368  SignR=0.631  tie=0.000
+  τ=0.335  RMSE=0.264  SignR=0.488  tie=0.000
+
+📊 Ensemble (RAW, no calibration) across top-K params:
+      spearman: 0.4192
+       kendall: 0.3056
+       pearson: 0.4548
+          rmse: 0.2891
+           mae: 0.2355
+            r2: -0.2565
+    neg_recall: 0.6100
+    pos_recall: 0.8846
+   sign_recall: 0.5967
+      tie_rate: 0.0001
+    saturation: 0.0000
+
+💾 Saved ['COMPOUND_ALPHA', 'NEUTRAL_WEIGHT', 'NEGATIVE_WEIGHT', 'BIAS', 'POS_TOKEN_SCALAR', 'NEG_TOKEN_SCALAR', 'POS_TOKEN_ADJ', 'NEG_TOKEN_ADJ', 'B_INCR', 'FIRST_PARAGRAPH_MULT', 'LAST_PARAGRAPH_MULT', 'FIRST_SENT_PARAGRAPH_MULT', 'LAST_SENT_PARAGRAPH_MULT', 'QUOTE_TITLE_BOOST', 'QUOTE_PASSAGE_BOOST', 'QUOTE_WORD_BOOST', 'QUOTE_SHORT_BOOST', 'SUBJECT_BOOST', 'ARTIST_BOOST', 'B_DECR', 'N_SCALAR'] to cache/globals.json
+
+=== FINAL SUMMARY (RAW ONLY) ===
+Per-parameter: top-3 distinct values from best trials (not-close dedup):
+  - COMPOUND_ALPHA: 0.6 | 0.75
+  - NEGATIVE_WEIGHT: 1.38
+  - NEUTRAL_WEIGHT: 0.15 | 0.126
+  - BIAS: 0.01 | 0.01452 | 0.09
+  - NEG_TOKEN_SCALAR: 1.3 | 2
+  - POS_TOKEN_SCALAR: 1.2 | 1.6 | 1.4
+  - NEG_TOKEN_ADJ: 1.1 | 0 | 1.3
+  - POS_TOKEN_ADJ: 0.8 | 0 | 1.3
+  - B_INCR: -0.6 | 0.6 | -0.2
+  - B_DECR: -0.6 | -0.2
+  - C_INCR: (not tuned / absent)
+  - N_SCALAR: -1.7 | -2.3
+  - FIRST_PARAGRAPH_MULT: 1.26 | 1.07
+  - LAST_PARAGRAPH_MULT: 1.68
+  - FIRST_SENT_PARAGRAPH_MULT: 0.95 | 1.045
+  - LAST_SENT_PARAGRAPH_MULT: 1.44
+  - QUOTE_WORD_BOOST: 0.87
+  - QUOTE_SHORT_BOOST: 0.94
+  - QUOTE_PASSAGE_BOOST: 0.61 | 0.55
+  - QUOTE_TITLE_BOOST: 1.19
+  - ARTIST_BOOST: 1.75
+  - SUBJECT_BOOST: 1.54 | 1.335
+  - QUOTE_TITLE_LEN_MIN: (not tuned / absent)
+  - QUOTE_TITLE_LEN_MAX: (not tuned / absent)
+  - QUOTE_TITLECASE_RATIO_THRESHOLD: (not tuned / absent)
+
+Raw ensemble (outer-CV mean):
+      spearman: 0.4192
+       kendall: 0.3056
+       pearson: 0.4548
+          rmse: 0.2891
+           mae: 0.2355
+            r2: -0.2565
+    neg_recall: 0.6100
+    pos_recall: 0.8846
+   sign_recall: 0.5967
+      tie_rate: 0.0001
+    saturation: 0.0000

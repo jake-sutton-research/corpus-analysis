@@ -1,0 +1,2006 @@
+{
+ "gold": {
+  "2003-08-04_spun_tones_max_plowman.txt__Spun - Tones & Max Plowman__Antonella Sirec.txt": {
+   "compound": 0.9977,
+   "neg": 0.018,
+   "neu": 0.877,
+   "pos": 0.105
+  },
+  "2003-08-11_mathew_jonson_typerope_ep.txt__Mathew Jonson - Typerope EP__Aaron Koh.txt": {
+   "compound": 0.9564,
+   "neg": 0.025,
+   "neu": 0.862,
+   "pos": 0.112
+  },
+  "2003-08-24_maximilian_hecker_rose.txt__Maximilian Hecker - Rose__Antonella Sirec.txt": {
+   "compound": -0.209,
+   "neg": 0.133,
+   "neu": 0.744,
+   "pos": 0.123
+  },
+  "2003-08-31_past_present_mixed_by_hipp_e_tony.txt__Past & Present mixed by Hipp-e & Tony__Antonella Sirec.txt": {
+   "compound": 0.9985,
+   "neg": 0.024,
+   "neu": 0.854,
+   "pos": 0.121
+  },
+  "2003-11-09_reflections_paul_van_dyk.txt__Reflections - Paul van Dyk__Antonella Sirec.txt": {
+   "compound": 0.9996,
+   "neg": 0.034,
+   "neu": 0.839,
+   "pos": 0.127
+  },
+  "2003-11-30_universal_religion_armin_van_buuren.txt__Universal Religion - Armin Van Buuren__Antonella Sirec.txt": {
+   "compound": 0.9997,
+   "neg": 0.026,
+   "neu": 0.831,
+   "pos": 0.143
+  },
+  "2003-12-03_coppe_nauru.txt__Coppe - Nauru__Karl Palma.txt": {
+   "compound": 0.97,
+   "neg": 0.039,
+   "neu": 0.863,
+   "pos": 0.098
+  },
+  "2004-03-02_diverse_one_a_m_.txt__Diverse – One A.M.__Karl Palma.txt": {
+   "compound": 0.9474,
+   "neg": 0.041,
+   "neu": 0.888,
+   "pos": 0.071
+  },
+  "2004-03-04_global_underground_026_james_lavelle_rom.txt__Global Underground 026_ James Lavelle - Romania__Antonella Sirec.txt": {
+   "compound": 0.9997,
+   "neg": 0.05,
+   "neu": 0.805,
+   "pos": 0.145
+  },
+  "2004-03-15_random_factor_convergence.txt__Random Factor - Convergence__Ben Hogwood.txt": {
+   "compound": 0.9949,
+   "neg": 0.007,
+   "neu": 0.798,
+   "pos": 0.196
+  },
+  "2004-06-07_barbara_brown_dammelo.txt__Barbara Brown - Dammelo__Robert Younan.txt": {
+   "compound": 0.9973,
+   "neg": 0.015,
+   "neu": 0.78,
+   "pos": 0.205
+  },
+  "2004-06-30_donae_o_mic_da_mic_don_t_watch_me_though.txt__Donae'o - Mic Da Mic_Don't Watch Me Though__Karl Palma.txt": {
+   "compound": -0.7197,
+   "neg": 0.046,
+   "neu": 0.936,
+   "pos": 0.018
+  },
+  "2004-07-13_alive_mixed_by_james_zabiela_renaissance.txt__ALiVE mixed by James Zabiela (Renaissance)__Robert Younan.txt": {
+   "compound": 0.9993,
+   "neg": 0.063,
+   "neu": 0.804,
+   "pos": 0.133
+  },
+  "2004-09-02_creamfields_mixed_by_paul_oakenfold.txt__Creamfields mixed by Paul Oakenfold__Antonella Sirec.txt": {
+   "compound": 0.9995,
+   "neg": 0.04,
+   "neu": 0.822,
+   "pos": 0.138
+  },
+  "2004-11-05_universal_religion_2004_live_from_armada.txt__Universal Religion 2004 - Live From Armada at Ibiza mixed by Armin van Buuren__Antonella Sirec.txt": {
+   "compound": 0.9998,
+   "neg": 0.03,
+   "neu": 0.778,
+   "pos": 0.192
+  },
+  "2005-02-05_joey_negro_in_the_house.txt__Joey Negro In the House__Samina Virani.txt": {
+   "compound": 0.969,
+   "neg": 0.02,
+   "neu": 0.849,
+   "pos": 0.13
+  },
+  "2005-06-29_tone_depth_ft_matt_shapiro_to_the_moon.txt__Tone Depth ft. Matt Shapiro - To The Moon__Michael Ta.txt": {
+   "compound": 0.7964,
+   "neg": 0.021,
+   "neu": 0.921,
+   "pos": 0.058
+  },
+  "2005-09-22_odissi_groupie.txt__Odissi - Groupie__Karl Palma.txt": {
+   "compound": 0.3781,
+   "neg": 0.089,
+   "neu": 0.808,
+   "pos": 0.103
+  },
+  "2005-11-07_pegz_axis.txt__Pegz - Axis__Helen.txt": {
+   "compound": 0.996,
+   "neg": 0.052,
+   "neu": 0.797,
+   "pos": 0.151
+  },
+  "2006-01-27_hilltop_hoods_clown_prince.txt__Hilltop Hoods - Clown Prince__Helen.txt": {
+   "compound": 0.8172,
+   "neg": 0.041,
+   "neu": 0.88,
+   "pos": 0.079
+  },
+  "2006-04-24_sissy_i_see_you.txt__Sissy - I See You__Michael Ta.txt": {
+   "compound": 0.991,
+   "neg": 0.034,
+   "neu": 0.821,
+   "pos": 0.146
+  },
+  "2006-07-14_atomic_hooligan_you_are_here_the_remixes.txt__Atomic Hooligan - You Are Here (The Remixes) Part 1__Karl Palma.txt": {
+   "compound": 0.9224,
+   "neg": 0.006,
+   "neu": 0.919,
+   "pos": 0.076
+  },
+  "2006-08-23_cassy_panorama_bar_01.txt__Cassy - Panorama Bar 01__Jacob Wright.txt": {
+   "compound": 0.9986,
+   "neg": 0.053,
+   "neu": 0.783,
+   "pos": 0.164
+  },
+  "2007-03-10_misstress_barbara_barcelona.txt__Misstress Barbara - Barcelona__Enrique Vanegas.txt": {
+   "compound": 0.7116,
+   "neg": 0.111,
+   "neu": 0.754,
+   "pos": 0.135
+  },
+  "2007-09-24_esg_a_south_bronx_story_2_collector_s_ed.txt__ESG - A South Bronx Story 2 - Collector's Edition_ Rarities__daniel bates.txt": {
+   "compound": 0.9947,
+   "neg": 0.068,
+   "neu": 0.757,
+   "pos": 0.175
+  },
+  "2007-10-04_stimming_funkworm.txt__Stimming - Funkworm__Todd L. Burns.txt": {
+   "compound": 0.9598,
+   "neg": 0.046,
+   "neu": 0.836,
+   "pos": 0.118
+  },
+  "2007-10-08_ricardo_villalobos_fabric_36.txt__Ricardo Villalobos - Fabric 36__Peter Chambers.txt": {
+   "compound": 0.9973,
+   "neg": 0.04,
+   "neu": 0.869,
+   "pos": 0.091
+  },
+  "2007-12-17_melchior_productions_ltd_don_juan_in_the.txt__Melchior Productions Ltd. - Don Juan_In The Spirit__Jacob Burns.txt": {
+   "compound": 0.9625,
+   "neg": 0.028,
+   "neu": 0.877,
+   "pos": 0.095
+  },
+  "2008-01-28_prosumer_brownstone_ep.txt__Prosumer - Brownstone EP__Todd L. Burns.txt": {
+   "compound": 0.9896,
+   "neg": 0.054,
+   "neu": 0.775,
+   "pos": 0.171
+  },
+  "2008-02-26_ricardo_villalobos_enfants_chants_.txt__Ricardo Villalobos - Enfants (Chants)__Todd L. Burns.txt": {
+   "compound": 0.9682,
+   "neg": 0.022,
+   "neu": 0.882,
+   "pos": 0.096
+  },
+  "2008-06-01_anja_schneider_beyond_the_valley.txt__Anja Schneider - Beyond the Valley__Jacob Burns.txt": {
+   "compound": 0.977,
+   "neg": 0.051,
+   "neu": 0.852,
+   "pos": 0.097
+  },
+  "2008-07-04_dinky_move_in_ep.txt__Dinky - Move In EP__Joshua Meggitt.txt": {
+   "compound": 0.9517,
+   "neg": 0.052,
+   "neu": 0.828,
+   "pos": 0.119
+  },
+  "2008-08-29_dave_powers_into_the_twilight_ep.txt__Dave Powers - Into the Twilight EP__Elly Schook.txt": {
+   "compound": 0.9857,
+   "neg": 0.024,
+   "neu": 0.827,
+   "pos": 0.15
+  },
+  "2009-03-09_joris_voorn_balance_014.txt__Joris Voorn - Balance 014__kristan Caryl.txt": {
+   "compound": 0.9618,
+   "neg": 0.03,
+   "neu": 0.889,
+   "pos": 0.081
+  },
+  "2009-07-10_joris_voorn_dusty_house_room_1.txt__Joris Voorn - Dusty House _ Room 1__Sam Louis.txt": {
+   "compound": 0.972,
+   "neg": 0.081,
+   "neu": 0.763,
+   "pos": 0.157
+  },
+  "2009-07-17_nick_curly_8bit_reasons_part_one.txt__Nick Curly - 8bit Reasons Part One__Grego O'Halloran.txt": {
+   "compound": 0.9643,
+   "neg": 0.032,
+   "neu": 0.883,
+   "pos": 0.085
+  },
+  "2009-07-22_dinky_lydian_ep.txt__Dinky - Lydian EP__Dan Hartner.txt": {
+   "compound": -0.6673,
+   "neg": 0.049,
+   "neu": 0.939,
+   "pos": 0.013
+  },
+  "2009-11-02_dinky_anemik.txt__Dinky - Anemik__Christine Kakaire.txt": {
+   "compound": 0.9227,
+   "neg": 0.074,
+   "neu": 0.833,
+   "pos": 0.093
+  },
+  "2009-12-09_cassy_simply_devotion.txt__Cassy - Simply Devotion__Ryan Keeling.txt": {
+   "compound": 0.9966,
+   "neg": 0.034,
+   "neu": 0.83,
+   "pos": 0.136
+  },
+  "2009-12-11_legowelt_the_liechtenstein_account.txt__Legowelt - The Liechtenstein Account__Richard Brophy.txt": {
+   "compound": 0.9757,
+   "neg": 0.05,
+   "neu": 0.799,
+   "pos": 0.151
+  },
+  "2010-01-06_tevo_howard_dreamer_s_reason_cafe.txt__Tevo Howard - Dreamer's Reason Cafe__Christine Kakaire.txt": {
+   "compound": 0.9935,
+   "neg": 0.037,
+   "neu": 0.839,
+   "pos": 0.124
+  },
+  "2010-02-02_gb_gb_interprets_his_contemporaries.txt__GB - GB Interprets His Contemporaries__Christine Kakaire.txt": {
+   "compound": 0.982,
+   "neg": 0.045,
+   "neu": 0.846,
+   "pos": 0.109
+  },
+  "2010-02-15_dbridge_instra_mental_present_autonomic_.txt__DBridge & Instra_Mental Present Autonomic - FabricLive.50__Paul Clarke.txt": {
+   "compound": 0.2946,
+   "neg": 0.047,
+   "neu": 0.916,
+   "pos": 0.037
+  },
+  "2010-03-01_p_toile_10_plus_1_reason.txt__P. Toile - 10 Plus 1 Reason__Christina Garcia.txt": {
+   "compound": 0.9744,
+   "neg": 0.054,
+   "neu": 0.813,
+   "pos": 0.134
+  },
+  "2010-03-02_toro_y_moi_causers_of_this.txt__Toro Y Moi - Causers Of This__Christine Kakaire.txt": {
+   "compound": 0.9928,
+   "neg": 0.037,
+   "neu": 0.827,
+   "pos": 0.136
+  },
+  "2010-03-12_mike_dehnert_dico_ep.txt__Mike Dehnert - Dico EP__Richard Brophy.txt": {
+   "compound": 0.9185,
+   "neg": 0.029,
+   "neu": 0.886,
+   "pos": 0.085
+  },
+  "2010-05-17_pete_heller_overtime_.txt__Pete Heller - Overtime__Ryan Keeling.txt": {
+   "compound": 0.9789,
+   "neg": 0.043,
+   "neu": 0.821,
+   "pos": 0.136
+  },
+  "2010-07-16_melchior_pronsato_puerto_rican_girls.txt__Melchior & Pronsato - Puerto Rican Girls__Christine Kakaire.txt": {
+   "compound": 0.9775,
+   "neg": 0.013,
+   "neu": 0.866,
+   "pos": 0.121
+  },
+  "2010-07-19_ikonika_edits_ep.txt__Ikonika - Edits EP__Andrew Ryce.txt": {
+   "compound": -0.5023,
+   "neg": 0.144,
+   "neu": 0.738,
+   "pos": 0.118
+  },
+  "2010-07-26_ellen_allien_our_utopie.txt__Ellen Allien - Our Utopie__Daniel Petry.txt": {
+   "compound": 0.9836,
+   "neg": 0.047,
+   "neu": 0.832,
+   "pos": 0.121
+  },
+  "2010-10-29_uffie_difficult.txt__Uffie - Difficult__Jack Haighton.txt": {
+   "compound": 0.5213,
+   "neg": 0.082,
+   "neu": 0.838,
+   "pos": 0.08
+  },
+  "2010-11-26_bloody_mary_arabesque.txt__Bloody Mary - Arabesque__Hannah Briley.txt": {
+   "compound": 0.9372,
+   "neg": 0.043,
+   "neu": 0.842,
+   "pos": 0.115
+  },
+  "2010-11-30_jacques_greene_the_look.txt__Jacques Greene - The Look__Andrew Ryce.txt": {
+   "compound": 0.9635,
+   "neg": 0.053,
+   "neu": 0.829,
+   "pos": 0.118
+  },
+  "2010-12-01_nocturnal_sunshine_can_t_hide_the_way_i_.txt__Nocturnal Sunshine - Can't Hide the Way I Feel__Andrew Ryce.txt": {
+   "compound": 0.9827,
+   "neg": 0.047,
+   "neu": 0.818,
+   "pos": 0.134
+  },
+  "2011-02-01_nina_kraviz_i_m_week.txt__Nina Kraviz - I'm Week__Christine Kakaire.txt": {
+   "compound": 0.9717,
+   "neg": 0.01,
+   "neu": 0.89,
+   "pos": 0.099
+  },
+  "2011-03-08_fancy_mike_madison_square_gardner.txt__Fancy Mike - Madison Square Gardner__Andrew Ryce.txt": {
+   "compound": 0.9618,
+   "neg": 0.038,
+   "neu": 0.858,
+   "pos": 0.104
+  },
+  "2011-04-06_k_s_h_e_routes_not_roots.txt__K-S.H.E. - Routes Not Roots__Andrew Ryce.txt": {
+   "compound": -0.9058,
+   "neg": 0.066,
+   "neu": 0.879,
+   "pos": 0.055
+  },
+  "2011-04-25_phil_kieran_nature_ep.txt__Phil Kieran - Nature EP__Nick Connellan.txt": {
+   "compound": 0.9837,
+   "neg": 0.037,
+   "neu": 0.822,
+   "pos": 0.141
+  },
+  "2011-06-17_jamie_xx_far_nearer.txt__Jamie XX - Far Nearer__Andrew Ryce.txt": {
+   "compound": 0.693,
+   "neg": 0.055,
+   "neu": 0.862,
+   "pos": 0.082
+  },
+  "2011-06-29_beaumont_blush_response.txt__Beaumont - Blush Response__Christine Kakaire.txt": {
+   "compound": 0.9913,
+   "neg": 0.039,
+   "neu": 0.8,
+   "pos": 0.16
+  },
+  "2011-06-29_ruby_my_dear_grinkgo.txt__Ruby My Dear - Grinkgo__holly dicker.txt": {
+   "compound": -0.7524,
+   "neg": 0.07,
+   "neu": 0.885,
+   "pos": 0.046
+  },
+  "2011-07-07_ada_meine_zarten_pfoten.txt__Ada - Meine Zarten Pfoten__Derek Miller.txt": {
+   "compound": 0.9952,
+   "neg": 0.032,
+   "neu": 0.824,
+   "pos": 0.145
+  },
+  "2011-07-28_seiji_no_other.txt__Seiji - No Other__holly dicker.txt": {
+   "compound": -0.5346,
+   "neg": 0.063,
+   "neu": 0.88,
+   "pos": 0.056
+  },
+  "2011-08-04_nightwave_feel_ep.txt__Nightwave - Feel EP__Jordan Rothlein.txt": {
+   "compound": 0.9924,
+   "neg": 0.024,
+   "neu": 0.782,
+   "pos": 0.194
+  },
+  "2011-08-09_submerse_bubblin.txt__Submerse - Bubblin__holly dicker.txt": {
+   "compound": 0.9647,
+   "neg": 0.05,
+   "neu": 0.809,
+   "pos": 0.141
+  },
+  "2011-10-20_echo_park_fiber_optic.txt__Echo Park - Fiber Optic__holly dicker.txt": {
+   "compound": -0.7348,
+   "neg": 0.067,
+   "neu": 0.892,
+   "pos": 0.042
+  },
+  "2011-11-03_plaid_scintilli.txt__Plaid - Scintilli__Daniel Petry.txt": {
+   "compound": 0.998,
+   "neg": 0.034,
+   "neu": 0.769,
+   "pos": 0.197
+  },
+  "2011-12-05_pinch_shackleton_pinch_shackleton.txt__Pinch & Shackleton - Pinch & Shackleton__holly dicker.txt": {
+   "compound": 0.977,
+   "neg": 0.057,
+   "neu": 0.839,
+   "pos": 0.104
+  },
+  "2012-01-10_efdemin_chicago_remixes_2.txt__Efdemin - Chicago Remixes 2__Philip Sherburne.txt": {
+   "compound": 0.9904,
+   "neg": 0.022,
+   "neu": 0.798,
+   "pos": 0.181
+  },
+  "2012-02-14_kyoka_ish.txt__Kyoka - iSH__Matt Unicomb.txt": {
+   "compound": 0.7269,
+   "neg": 0.037,
+   "neu": 0.888,
+   "pos": 0.075
+  },
+  "2012-02-17_grimes_visions.txt__Grimes - Visions__Andrew Ryce.txt": {
+   "compound": 0.9212,
+   "neg": 0.072,
+   "neu": 0.827,
+   "pos": 0.101
+  },
+  "2012-02-29_luciano_esse_green_ep.txt__Luciano Esse - Green EP__Greg Sawyer.txt": {
+   "compound": -0.9265,
+   "neg": 0.119,
+   "neu": 0.836,
+   "pos": 0.044
+  },
+  "2012-03-05_nina_kraviz_nina_kraviz.txt__Nina Kraviz - Nina Kraviz__Derek Miller.txt": {
+   "compound": 0.9695,
+   "neg": 0.013,
+   "neu": 0.907,
+   "pos": 0.08
+  },
+  "2012-03-09_machinedrum_nastyfuckk.txt__Machinedrum - Nastyfuckk__Kate Magoc.txt": {
+   "compound": -0.7693,
+   "neg": 0.08,
+   "neu": 0.874,
+   "pos": 0.046
+  },
+  "2012-03-27_john_barera_mile_end.txt__John Barera - Mile End__kristan Caryl.txt": {
+   "compound": 0.974,
+   "neg": 0.025,
+   "neu": 0.853,
+   "pos": 0.122
+  },
+  "2012-04-03_adeline_love_handles_you.txt__Adeline - Love Handles You__Hannah Briley.txt": {
+   "compound": 0.9441,
+   "neg": 0.05,
+   "neu": 0.823,
+   "pos": 0.128
+  },
+  "2012-04-19_jubilee_pop_it_.txt__Jubilee - Pop It!__Kate Magoc.txt": {
+   "compound": 0.7163,
+   "neg": 0.039,
+   "neu": 0.888,
+   "pos": 0.073
+  },
+  "2012-05-24_mother_rose_mother_rose_001.txt__Mother Rose - Mother Rose 001__kristan Caryl.txt": {
+   "compound": 0.9752,
+   "neg": 0.032,
+   "neu": 0.856,
+   "pos": 0.112
+  },
+  "2012-07-04_oceania_postable_ep.txt__Oceania - Postable EP__holly dicker.txt": {
+   "compound": 0.6253,
+   "neg": 0.035,
+   "neu": 0.91,
+   "pos": 0.054
+  },
+  "2012-07-06_ornette_crazy.txt__Ornette - Crazy__Greg Sawyer.txt": {
+   "compound": 0.9891,
+   "neg": 0.038,
+   "neu": 0.791,
+   "pos": 0.171
+  },
+  "2012-07-20_dez_andres_things_u_like.txt__Dez Andres - Things U Like__kristan Caryl.txt": {
+   "compound": 0.9857,
+   "neg": 0.078,
+   "neu": 0.738,
+   "pos": 0.183
+  },
+  "2012-08-09_leon_in_my_factory.txt__Leon - In My Factory__Marcus Barnes.txt": {
+   "compound": 0.9372,
+   "neg": 0.023,
+   "neu": 0.902,
+   "pos": 0.074
+  },
+  "2012-08-16_moomin_she_said_she_won_t_be_that_long_a.txt__Moomin - She Said She Won't Be That Long Away__Andrew Ryce.txt": {
+   "compound": 0.9769,
+   "neg": 0.026,
+   "neu": 0.86,
+   "pos": 0.114
+  },
+  "2012-08-17_arca_stretch_2.txt__Arca - Stretch 2__Andrew Ryce.txt": {
+   "compound": -0.9819,
+   "neg": 0.145,
+   "neu": 0.765,
+   "pos": 0.09
+  },
+  "2012-09-11_jj_doom_key_to_the_kuffs_.txt__JJ DOOM - Key to the Kuffs__James Lawrence.txt": {
+   "compound": 0.5486,
+   "neg": 0.058,
+   "neu": 0.874,
+   "pos": 0.068
+  },
+  "2012-09-24_steffi_schraper_ep.txt__Steffi - Schraper EP__Nick Connellan.txt": {
+   "compound": 0.896,
+   "neg": 0.063,
+   "neu": 0.828,
+   "pos": 0.109
+  },
+  "2013-07-09_sophie_bipp_elle.txt__SOPHIE - Bipp _ Elle__Andrew Ryce.txt": {
+   "compound": 0.9468,
+   "neg": 0.054,
+   "neu": 0.833,
+   "pos": 0.113
+  },
+  "2013-07-10_various_garden_of_problems_remixes.txt__Various - Garden Of Problems Remixes__Maya Kalev.txt": {
+   "compound": 0.9876,
+   "neg": 0.031,
+   "neu": 0.818,
+   "pos": 0.152
+  },
+  "2013-07-23_special_request_hardcore_ep.txt__Special Request - Hardcore EP__Maya Kalev.txt": {
+   "compound": 0.9607,
+   "neg": 0.082,
+   "neu": 0.765,
+   "pos": 0.153
+  },
+  "2013-09-19_lost_midas_memory_flux.txt__Lost Midas - Memory Flux__Andrew Ryce.txt": {
+   "compound": 0.9628,
+   "neg": 0.079,
+   "neu": 0.758,
+   "pos": 0.164
+  },
+  "2013-10-21_livity_sound_livity_sound_.txt__Livity Sound - Livity Sound__Andrew Ryce.txt": {
+   "compound": 0.9929,
+   "neg": 0.047,
+   "neu": 0.824,
+   "pos": 0.129
+  },
+  "2013-10-25_ripatti_ripatti_01_.txt__Ripatti - Ripatti 01__Maya Kalev.txt": {
+   "compound": -0.5423,
+   "neg": 0.061,
+   "neu": 0.89,
+   "pos": 0.049
+  },
+  "2013-11-11_dream_koala_odyssey.txt__Dream Koala - Odyssey__Tom Banham.txt": {
+   "compound": 0.9442,
+   "neg": 0.079,
+   "neu": 0.778,
+   "pos": 0.143
+  },
+  "2013-12-11_theo_parrish_long_walk_in_your_sun_straw.txt__Theo Parrish - Long Walk In Your Sun _ Strawberry Dragon__Will Lynch.txt": {
+   "compound": 0.9886,
+   "neg": 0.037,
+   "neu": 0.814,
+   "pos": 0.149
+  },
+  "2014-02-14_avalon_emerson_pressure_quoi_.txt__Avalon Emerson - Pressure _ Quoi!__Tom Banham.txt": {
+   "compound": 0.9267,
+   "neg": 0.067,
+   "neu": 0.813,
+   "pos": 0.119
+  },
+  "2014-02-28_dinky_xanex_remixes_.txt__Dinky - Xanex (Remixes)__Stephen Worthy.txt": {
+   "compound": -0.8271,
+   "neg": 0.103,
+   "neu": 0.843,
+   "pos": 0.054
+  },
+  "2014-03-06_neneh_cherry_blank_project.txt__Neneh Cherry - Blank Project__Tony Naylor.txt": {
+   "compound": 0.994,
+   "neg": 0.041,
+   "neu": 0.82,
+   "pos": 0.139
+  },
+  "2014-03-18_phil_kieran_going_there.txt__Phil Kieran - Going There__Andrew Ryce.txt": {
+   "compound": 0.7725,
+   "neg": 0.009,
+   "neu": 0.939,
+   "pos": 0.052
+  },
+  "2014-04-16_dillon_the_unknown_.txt__Dillon - The Unknown__Tony Naylor.txt": {
+   "compound": 0.978,
+   "neg": 0.091,
+   "neu": 0.739,
+   "pos": 0.17
+  },
+  "2014-04-25_aurora_halal_passageway_ep.txt__Aurora Halal - Passageway EP__Maya Kalev.txt": {
+   "compound": 0.8382,
+   "neg": 0.015,
+   "neu": 0.918,
+   "pos": 0.067
+  },
+  "2014-04-28_matt_karmil_.txt__Matt Karmil - ----__Matt Unicomb.txt": {
+   "compound": 0.8982,
+   "neg": 0.059,
+   "neu": 0.844,
+   "pos": 0.097
+  },
+  "2014-05-22_throwing_shade_19_jewels_ep.txt__Throwing Shade - 19 Jewels EP__Maya Kalev.txt": {
+   "compound": 0.9843,
+   "neg": 0.077,
+   "neu": 0.707,
+   "pos": 0.217
+  },
+  "2014-05-27_blondes_rewire_ep.txt__Blondes - Rewire EP__Maya Kalev.txt": {
+   "compound": 0.8654,
+   "neg": 0.06,
+   "neu": 0.835,
+   "pos": 0.105
+  },
+  "2014-06-04_a_winged_victory_for_the_sullen_atomos_v.txt__A Winged Victory For The Sullen - Atomos VII__Maya Kalev.txt": {
+   "compound": 0.9051,
+   "neg": 0.036,
+   "neu": 0.862,
+   "pos": 0.102
+  },
+  "2014-06-24_kissey_initiation_ep_.txt__Kissey - Initiation EP__Maya Kalev.txt": {
+   "compound": 0.9432,
+   "neg": 0.017,
+   "neu": 0.846,
+   "pos": 0.137
+  },
+  "2014-06-27_sterac_klockworks_12.txt__Sterac - Klockworks 12__Andrew Ryce.txt": {
+   "compound": 0.7227,
+   "neg": 0.034,
+   "neu": 0.903,
+   "pos": 0.063
+  },
+  "2014-12-05_maya_jane_coles_from_the_dark_ep.txt__Maya Jane Coles - From The Dark EP__Carlos Hawthorn.txt": {
+   "compound": 0.9513,
+   "neg": 0.055,
+   "neu": 0.828,
+   "pos": 0.118
+  },
+  "2015-01-30_youandewan_spiral_arms.txt__Youandewan - Spiral Arms__Stephen Worthy.txt": {
+   "compound": 0.9473,
+   "neg": 0.079,
+   "neu": 0.764,
+   "pos": 0.158
+  },
+  "2015-02-04_s_a_m_delaphine_003.txt__S.A.M. - Delaphine 003__Ray Philp.txt": {
+   "compound": 0.9928,
+   "neg": 0.016,
+   "neu": 0.771,
+   "pos": 0.213
+  },
+  "2015-03-02_damu_holed_up_in_the_hovel.txt__Damu - Holed Up In The Hovel__Angus Finlayson.txt": {
+   "compound": 0.4827,
+   "neg": 0.124,
+   "neu": 0.731,
+   "pos": 0.144
+  },
+  "2015-03-05_lotic_heterocetera.txt__Lotic - Heterocetera__Andrew Ryce.txt": {
+   "compound": -0.9561,
+   "neg": 0.137,
+   "neu": 0.772,
+   "pos": 0.09
+  },
+  "2015-03-06_joseph_capriati_fabric_80.txt__Joseph Capriati - fabric 80__Paul Clarke.txt": {
+   "compound": 0.9864,
+   "neg": 0.06,
+   "neu": 0.796,
+   "pos": 0.144
+  },
+  "2015-04-17_t_esselle_garibaldi.txt__T. Esselle - Garibaldi__Ray Philp.txt": {
+   "compound": 0.6808,
+   "neg": 0.034,
+   "neu": 0.893,
+   "pos": 0.073
+  },
+  "2015-04-22_ekoplekz_entropik_ep.txt__Ekoplekz - Entropik EP__Angus Finlayson.txt": {
+   "compound": 0.9744,
+   "neg": 0.054,
+   "neu": 0.801,
+   "pos": 0.145
+  },
+  "2015-05-20_lakker_tundra.txt__Lakker - Tundra__holly dicker.txt": {
+   "compound": 0.9527,
+   "neg": 0.052,
+   "neu": 0.851,
+   "pos": 0.097
+  },
+  "2015-06-15_dollska_so_long_for_a_small_storm.txt__Dollska - So Long For A Small Storm__Ray Philp.txt": {
+   "compound": 0.9405,
+   "neg": 0.016,
+   "neu": 0.892,
+   "pos": 0.092
+  },
+  "2015-07-16_aurora_halal_shapeshifter.txt__Aurora Halal - Shapeshifter__Angus Finlayson.txt": {
+   "compound": 0.8234,
+   "neg": 0.055,
+   "neu": 0.851,
+   "pos": 0.094
+  },
+  "2015-07-20_hauntologists_hauntologists.txt__Hauntologists - Hauntologists__holly dicker.txt": {
+   "compound": 0.9434,
+   "neg": 0.024,
+   "neu": 0.915,
+   "pos": 0.06
+  },
+  "2015-09-02_steffi_jbw25.txt__Steffi - JBW25__Ray Philp.txt": {
+   "compound": 0.9147,
+   "neg": 0.034,
+   "neu": 0.872,
+   "pos": 0.094
+  },
+  "2015-09-07_various_like_comment_comments.txt__Various - Like Comment Comments__Angus Finlayson.txt": {
+   "compound": 0.9334,
+   "neg": 0.034,
+   "neu": 0.861,
+   "pos": 0.105
+  },
+  "2015-09-17_gwilym_gold_a_paradise.txt__Gwilym Gold - A Paradise__Angus Finlayson.txt": {
+   "compound": 0.9976,
+   "neg": 0.039,
+   "neu": 0.759,
+   "pos": 0.202
+  },
+  "2015-09-30_joris_voorn_fabric_83.txt__Joris Voorn -­ fabric 83__kristan Caryl.txt": {
+   "compound": 0.9506,
+   "neg": 0.067,
+   "neu": 0.832,
+   "pos": 0.101
+  },
+  "2015-10-22_a_made_up_sound_ams007_008.txt__A Made Up Sound - AMS007 _ 008__Andrew Ryce.txt": {
+   "compound": 0.5285,
+   "neg": 0.03,
+   "neu": 0.916,
+   "pos": 0.053
+  },
+  "2015-11-16_contours_technician.txt__Contours - Technician__Ray Philp.txt": {
+   "compound": 0.6957,
+   "neg": 0.0,
+   "neu": 0.954,
+   "pos": 0.046
+  },
+  "2015-11-23_brian_ring_movements_ep.txt__Brian Ring - Movements EP__Ray Philp.txt": {
+   "compound": 0.8658,
+   "neg": 0.0,
+   "neu": 0.892,
+   "pos": 0.108
+  },
+  "2015-11-27_dan_white_off_bluff_ep.txt__Dan White - Off Bluff EP__Patric Fallon.txt": {
+   "compound": 0.9874,
+   "neg": 0.041,
+   "neu": 0.789,
+   "pos": 0.17
+  },
+  "2016-01-12_miss_red_murder.txt__Miss Red - Murder__Paul Clarke.txt": {
+   "compound": -0.9711,
+   "neg": 0.123,
+   "neu": 0.797,
+   "pos": 0.079
+  },
+  "2016-01-15_andr_bratten_gode.txt__André Bratten - Gode__Glenn Jackson.txt": {
+   "compound": 0.7985,
+   "neg": 0.046,
+   "neu": 0.883,
+   "pos": 0.07
+  },
+  "2016-01-28_brendon_moeller_the_return.txt__Brendon Moeller - The Return__Steph Lee.txt": {
+   "compound": -0.2056,
+   "neg": 0.051,
+   "neu": 0.897,
+   "pos": 0.052
+  },
+  "2016-02-02_benedikt_frey_ghosts.txt__Benedikt Frey - Ghosts__Patric Fallon.txt": {
+   "compound": -0.7336,
+   "neg": 0.107,
+   "neu": 0.827,
+   "pos": 0.065
+  },
+  "2016-02-09_gunnar_haslam_athabaskan_languages.txt__Gunnar Haslam ­- Athabaskan Languages__holly dicker.txt": {
+   "compound": 0.9258,
+   "neg": 0.028,
+   "neu": 0.889,
+   "pos": 0.083
+  },
+  "2016-02-17_s_s_gunver_ryberg_aftryk.txt__SØS Gunver Ryberg ­- AFTRYK__holly dicker.txt": {
+   "compound": -0.6073,
+   "neg": 0.078,
+   "neu": 0.847,
+   "pos": 0.075
+  },
+  "2016-03-09_throwing_shade_house_of_silk.txt__Throwing Shade - House Of Silk__Andrew Ryce.txt": {
+   "compound": 0.9925,
+   "neg": 0.038,
+   "neu": 0.77,
+   "pos": 0.192
+  },
+  "2016-03-10_avalon_emerson_whities_006.txt__Avalon Emerson - Whities 006__Ray Philp.txt": {
+   "compound": 0.9799,
+   "neg": 0.044,
+   "neu": 0.81,
+   "pos": 0.146
+  },
+  "2016-03-14_zora_jones_ruby_fifths.txt__Zora Jones ­- Ruby Fifths__holly dicker.txt": {
+   "compound": 0.836,
+   "neg": 0.008,
+   "neu": 0.942,
+   "pos": 0.05
+  },
+  "2016-03-24_a_sha_devi_of_matter_and_spirit_remixes.txt__Aïsha Devi - Of Matter And Spirit Remixes__holly dicker.txt": {
+   "compound": 0.1531,
+   "neg": 0.068,
+   "neu": 0.844,
+   "pos": 0.088
+  },
+  "2016-05-04_demian_licht_female_criminals_vol_1.txt__Demian Licht - Female Criminals Vol. 1__Ray Philp.txt": {
+   "compound": 0.4115,
+   "neg": 0.137,
+   "neu": 0.712,
+   "pos": 0.151
+  },
+  "2016-05-12_xxxy_no_matter_ep.txt__xxxy - No Matter EP__Steph Lee.txt": {
+   "compound": 0.9916,
+   "neg": 0.03,
+   "neu": 0.788,
+   "pos": 0.181
+  },
+  "2016-05-18_kaytranada_99_9_.txt__Kaytranada - 99.9%__Andrew Ryce.txt": {
+   "compound": 0.9928,
+   "neg": 0.014,
+   "neu": 0.888,
+   "pos": 0.098
+  },
+  "2016-06-12_anohni_hopelessness.txt__Anohni - Hopelessness__Angus Finlayson.txt": {
+   "compound": -0.8825,
+   "neg": 0.094,
+   "neu": 0.83,
+   "pos": 0.076
+  },
+  "2016-07-22_keita_sano_miles_ep.txt__Keita Sano - Miles EP__Angus Finlayson.txt": {
+   "compound": 0.7684,
+   "neg": 0.055,
+   "neu": 0.859,
+   "pos": 0.087
+  },
+  "2016-07-26_sky_h1_motion_ep.txt__Sky H1 - Motion EP__Angus Finlayson.txt": {
+   "compound": 0.9915,
+   "neg": 0.053,
+   "neu": 0.743,
+   "pos": 0.204
+  },
+  "2016-08-04_motion_graphics_brass_mechanics_tarahuma.txt__Motion Graphics - Brass Mechanics _ Tarahumara__Patric Fallon.txt": {
+   "compound": 0.7373,
+   "neg": 0.032,
+   "neu": 0.9,
+   "pos": 0.067
+  },
+  "2016-08-04_seixlack_bed_bug_bites.txt__SeixlacK ­- Bed Bug Bites__holly dicker.txt": {
+   "compound": 0.8313,
+   "neg": 0.024,
+   "neu": 0.89,
+   "pos": 0.086
+  },
+  "2016-08-08_crooked_man_this_machine_kills_me_.txt__Crooked Man - This Machine (Kills Me)__Lisa Blanning.txt": {
+   "compound": 0.8462,
+   "neg": 0.011,
+   "neu": 0.926,
+   "pos": 0.063
+  },
+  "2016-08-10_the_bug_box_iceman.txt__The Bug -­ Box _ Iceman__holly dicker.txt": {
+   "compound": -0.7783,
+   "neg": 0.071,
+   "neu": 0.877,
+   "pos": 0.052
+  },
+  "2016-08-17_nhk_yx_koyxen_doom_steppy_reverb.txt__NHK yx Koyxen - Doom Steppy Reverb__holly dicker.txt": {
+   "compound": 0.9523,
+   "neg": 0.083,
+   "neu": 0.787,
+   "pos": 0.13
+  },
+  "2016-08-25_umfang_riffs.txt__Umfang - Riffs__Steph Lee.txt": {
+   "compound": 0.9313,
+   "neg": 0.042,
+   "neu": 0.847,
+   "pos": 0.111
+  },
+  "2016-09-13_iformat_when_the_walls_have_ears_ep.txt__iFormat - When The Walls Have Ears EP__holly dicker.txt": {
+   "compound": -0.9851,
+   "neg": 0.172,
+   "neu": 0.806,
+   "pos": 0.022
+  },
+  "2016-09-14_ryan_james_ford_g5olk_4rfete.txt__Ryan James Ford - G5olk 4Rfete__holly dicker.txt": {
+   "compound": 0.9428,
+   "neg": 0.042,
+   "neu": 0.857,
+   "pos": 0.101
+  },
+  "2016-09-29_marco_zenker_phony_pictures.txt__Marco Zenker - Phony Pictures__Patric Fallon.txt": {
+   "compound": 0.6442,
+   "neg": 0.082,
+   "neu": 0.818,
+   "pos": 0.1
+  },
+  "2016-10-20_acid_arab_musique_de_france.txt__Acid Arab - Musique De France__Lisa Blanning.txt": {
+   "compound": 0.9924,
+   "neg": 0.007,
+   "neu": 0.865,
+   "pos": 0.128
+  },
+  "2016-11-07_rroxymore_organ_smith.txt__rRoxymore - Organ Smith__Ray Philp.txt": {
+   "compound": 0.9601,
+   "neg": 0.029,
+   "neu": 0.853,
+   "pos": 0.118
+  },
+  "2016-11-16_tlim_shug_mutuality_ep.txt__Tlim Shug - Mutuality EP__holly dicker.txt": {
+   "compound": 0.9272,
+   "neg": 0.039,
+   "neu": 0.848,
+   "pos": 0.113
+  },
+  "2016-11-30_various_mumdance_logos_present_different.txt__Various - Mumdance & Logos Present Different Circles__Steph Kretowicz.txt": {
+   "compound": 0.6712,
+   "neg": 0.0,
+   "neu": 0.97,
+   "pos": 0.03
+  },
+  "2016-12-03_or_la_uk_lonely.txt__Or_la - UK Lonely__holly dicker.txt": {
+   "compound": 0.9013,
+   "neg": 0.046,
+   "neu": 0.845,
+   "pos": 0.109
+  },
+  "2016-12-13_duckett_stories_of_data_loss.txt__Duckett - Stories Of Data Loss__Angus Finlayson.txt": {
+   "compound": 0.9755,
+   "neg": 0.049,
+   "neu": 0.824,
+   "pos": 0.127
+  },
+  "2016-12-15_adr_throat.txt__ADR - Throat__Lisa Blanning.txt": {
+   "compound": 0.9834,
+   "neg": 0.024,
+   "neu": 0.854,
+   "pos": 0.122
+  },
+  "2016-12-22_unbroken_dub_forty_six_knobs_machine.txt__Unbroken Dub - Forty Six Knobs Machine__Angus Finlayson.txt": {
+   "compound": 0.296,
+   "neg": 0.032,
+   "neu": 0.93,
+   "pos": 0.039
+  },
+  "2017-02-14_jenifa_mayanja_orbit_02.txt__Jenifa Mayanja - Orbit 02__Andrew Ryce.txt": {
+   "compound": 0.992,
+   "neg": 0.02,
+   "neu": 0.797,
+   "pos": 0.184
+  },
+  "2017-02-17_born_in_flamez_careful_you_might_tear_th.txt__Born In Flamez - Careful You Might Tear The Sound__Lisa Blanning.txt": {
+   "compound": 0.9625,
+   "neg": 0.0,
+   "neu": 0.883,
+   "pos": 0.117
+  },
+  "2017-03-03_jasss_es_complicado.txt__Jasss - Es Complicado__holly dicker.txt": {
+   "compound": 0.5106,
+   "neg": 0.05,
+   "neu": 0.866,
+   "pos": 0.083
+  },
+  "2017-03-13_nochexxx_planet_bangs.txt__NOCHEXXX - Planet Bangs__Bianca Giulione.txt": {
+   "compound": -0.7783,
+   "neg": 0.063,
+   "neu": 0.891,
+   "pos": 0.046
+  },
+  "2017-03-21_hemka_the_mystery_of_the_black_flamingo.txt__Hemka - The Mystery Of The Black Flamingo__holly dicker.txt": {
+   "compound": -0.7876,
+   "neg": 0.098,
+   "neu": 0.848,
+   "pos": 0.054
+  },
+  "2017-04-03_deena_abdelwahed_klabb.txt__Deena Abdelwahed - Klabb__Lisa Blanning.txt": {
+   "compound": 0.8638,
+   "neg": 0.031,
+   "neu": 0.894,
+   "pos": 0.075
+  },
+  "2017-04-05_noncompliant_more_than_surviving.txt__Noncompliant - More Than Surviving__Andrew Ryce.txt": {
+   "compound": 0.9731,
+   "neg": 0.011,
+   "neu": 0.877,
+   "pos": 0.113
+  },
+  "2017-04-12_dreamcast_liquid_deep.txt__Dreamcast - Liquid Deep__Matt McDermott.txt": {
+   "compound": 0.9921,
+   "neg": 0.007,
+   "neu": 0.791,
+   "pos": 0.202
+  },
+  "2017-04-17_lady_blacktronika_a_lonely_space_program.txt__Lady Blacktronika - A Lonely Space Program__Steph Lee.txt": {
+   "compound": 0.6581,
+   "neg": 0.091,
+   "neu": 0.825,
+   "pos": 0.085
+  },
+  "2017-04-21_f_llakzoid_london_sessions_feat_j_spacem.txt__Föllakzoid - London Sessions feat. J. Spaceman__Lisa Blanning.txt": {
+   "compound": 0.9178,
+   "neg": 0.0,
+   "neu": 0.9,
+   "pos": 0.1
+  },
+  "2017-04-28_pharmakon_contact.txt__Pharmakon - Contact__holly dicker.txt": {
+   "compound": -0.8457,
+   "neg": 0.096,
+   "neu": 0.836,
+   "pos": 0.069
+  },
+  "2017-05-03_organ_tapes_words_fall_to_ground.txt__Organ Tapes -  Words Fall To Ground__Lisa Blanning.txt": {
+   "compound": 0.7935,
+   "neg": 0.063,
+   "neu": 0.838,
+   "pos": 0.099
+  },
+  "2017-05-03_wilted_woman_diary_of_a_woman.txt__Wilted Woman - Diary Of A Woman__holly dicker.txt": {
+   "compound": 0.9732,
+   "neg": 0.114,
+   "neu": 0.717,
+   "pos": 0.169
+  },
+  "2017-05-06_sophia_kennedy_sophia_kennedy.txt__Sophia Kennedy - Sophia Kennedy__Claire Sawers.txt": {
+   "compound": 0.9903,
+   "neg": 0.023,
+   "neu": 0.844,
+   "pos": 0.134
+  },
+  "2017-05-24_oliver_coates_eliza_mccarthy_micachu_pea.txt__Oliver Coates _ Eliza McCarthy -  Micachu - Peace &  Riding Through Drinking Harpo Dine__Lisa Blanning.txt": {
+   "compound": 0.9901,
+   "neg": 0.0,
+   "neu": 0.831,
+   "pos": 0.169
+  },
+  "2017-06-22_laksa_camo.txt__Laksa - Camo__Lisa Blanning.txt": {
+   "compound": 0.9832,
+   "neg": 0.011,
+   "neu": 0.836,
+   "pos": 0.153
+  },
+  "2017-07-12_chlo_the_dawn.txt__Chloé - The Dawn__Steph Lee.txt": {
+   "compound": 0.9207,
+   "neg": 0.035,
+   "neu": 0.873,
+   "pos": 0.092
+  },
+  "2017-07-14_shxcxchcxsh_r_sten_1.txt__SHXCXCHCXSH - Rösten 1__Steph Lee.txt": {
+   "compound": 0.8807,
+   "neg": 0.0,
+   "neu": 0.939,
+   "pos": 0.061
+  },
+  "2017-07-19_javiera_gonz_lez_the_beat_is_on.txt__Javiera González - The Beat Is On__Lisa Blanning.txt": {
+   "compound": 0.8876,
+   "neg": 0.044,
+   "neu": 0.85,
+   "pos": 0.106
+  },
+  "2017-07-21_age_of_love_the_age_of_love_solomun_rena.txt__Age Of Love - The Age Of Love (Solomun Renaissance Remix)__Matt Unicomb.txt": {
+   "compound": 0.9643,
+   "neg": 0.03,
+   "neu": 0.846,
+   "pos": 0.123
+  },
+  "2017-07-24_deniz_kurtel_the_fifth_house.txt__Deniz Kurtel - The Fifth House__Matt Unicomb.txt": {
+   "compound": 0.8847,
+   "neg": 0.032,
+   "neu": 0.893,
+   "pos": 0.075
+  },
+  "2017-08-04_klaus_cry_tuff_gus_bela.txt__Klaus - Cry Tuff _ Gus _ Bela__Angus Finlayson.txt": {
+   "compound": -0.8183,
+   "neg": 0.12,
+   "neu": 0.786,
+   "pos": 0.094
+  },
+  "2017-08-11_cop_envy_ts014.txt__Cop Envy - TS014__holly dicker.txt": {
+   "compound": -0.6597,
+   "neg": 0.121,
+   "neu": 0.796,
+   "pos": 0.083
+  },
+  "2017-08-15_minimal_violence_acid_lakes.txt__Minimal Violence - Acid Lakes__holly dicker.txt": {
+   "compound": 0.9641,
+   "neg": 0.045,
+   "neu": 0.81,
+   "pos": 0.145
+  },
+  "2017-08-17_osamu_kimoto_telegraph_hill_ryujin.txt__Osamu Kimoto - Telegraph Hill _ Ryujin__Angus Finlayson.txt": {
+   "compound": 0.9943,
+   "neg": 0.025,
+   "neu": 0.803,
+   "pos": 0.172
+  },
+  "2017-08-19_nadia_struiwigh_lenticular.txt__Nadia Struiwigh - Lenticular__holly dicker.txt": {
+   "compound": 0.9492,
+   "neg": 0.042,
+   "neu": 0.856,
+   "pos": 0.102
+  },
+  "2017-09-05_pan_daijing_lack.txt__Pan Daijing - Lack__Bianca Giulione.txt": {
+   "compound": 0.2157,
+   "neg": 0.077,
+   "neu": 0.858,
+   "pos": 0.065
+  },
+  "2017-09-18_jasss_weightless.txt__JASSS - Weightless__holly dicker.txt": {
+   "compound": 0.8888,
+   "neg": 0.05,
+   "neu": 0.86,
+   "pos": 0.09
+  },
+  "2017-09-21_fantastic_twins_the_new_you.txt__Fantastic Twins - The New You__Ray Philp.txt": {
+   "compound": 0.1292,
+   "neg": 0.073,
+   "neu": 0.86,
+   "pos": 0.067
+  },
+  "2017-09-22_coucou_chloe_erika_jane.txt__Coucou Chloe - Erika Jane__Lisa Blanning.txt": {
+   "compound": 0.9401,
+   "neg": 0.029,
+   "neu": 0.854,
+   "pos": 0.117
+  },
+  "2017-09-22_steffi_world_of_the_waking_state.txt__Steffi - World Of The Waking State__Matt Unicomb.txt": {
+   "compound": 0.9458,
+   "neg": 0.049,
+   "neu": 0.857,
+   "pos": 0.094
+  },
+  "2017-09-29_sieren_ascension_ep.txt__Sieren - Ascension EP__Lisa Blanning.txt": {
+   "compound": 0.9382,
+   "neg": 0.041,
+   "neu": 0.843,
+   "pos": 0.116
+  },
+  "2017-11-09_wilted_woman_home_listener.txt__Wilted Woman - Home Listener__Angus Finlayson.txt": {
+   "compound": -0.902,
+   "neg": 0.1,
+   "neu": 0.856,
+   "pos": 0.044
+  },
+  "2017-12-19_nabihah_iqbal_weighing_of_the_heart.txt__Nabihah Iqbal - Weighing Of The Heart__Steph Lee.txt": {
+   "compound": 0.9199,
+   "neg": 0.071,
+   "neu": 0.828,
+   "pos": 0.101
+  },
+  "2018-01-11_hank_jackson_untitled.txt__Hank Jackson - Untitled__Mark Smith.txt": {
+   "compound": 0.9841,
+   "neg": 0.033,
+   "neu": 0.835,
+   "pos": 0.132
+  },
+  "2018-01-15_minimum_syndicat_sunil_sharpe_joyless_eu.txt__Minimum Syndicat, Sunil Sharpe - Joyless Euphoria__holly dicker.txt": {
+   "compound": 0.7569,
+   "neg": 0.093,
+   "neu": 0.795,
+   "pos": 0.112
+  },
+  "2018-01-19_omar_give_me_no_dame.txt__Omar - Give Me No Dame__Aurora Mitchell.txt": {
+   "compound": 0.961,
+   "neg": 0.037,
+   "neu": 0.859,
+   "pos": 0.104
+  },
+  "2018-01-26_valerie_dore_get_closer.txt__Valerie Dore ‎- Get Closer__Johnny Lieu.txt": {
+   "compound": 0.9827,
+   "neg": 0.012,
+   "neu": 0.823,
+   "pos": 0.165
+  },
+  "2018-02-02_charlotte_de_witte_brussels_ep.txt__Charlotte De Witte - Brussels EP__holly dicker.txt": {
+   "compound": 0.9318,
+   "neg": 0.026,
+   "neu": 0.891,
+   "pos": 0.083
+  },
+  "2018-03-15_electric_indigo_5_1_1_5_9_3.txt__Electric Indigo - 5 1 1 5 9 3__Steph Lee.txt": {
+   "compound": 0.9308,
+   "neg": 0.064,
+   "neu": 0.836,
+   "pos": 0.099
+  },
+  "2018-05-01_elysia_crampton_elysia_crampton.txt__Elysia Crampton - Elysia Crampton__Max Pearl.txt": {
+   "compound": 0.9603,
+   "neg": 0.076,
+   "neu": 0.799,
+   "pos": 0.125
+  },
+  "2018-08-01_amnesia_scanner_as_chaos_as_a_w_o_l_.txt__Amnesia Scanner - AS Chaos _ AS A.W.O.L.__Steph Kretowicz.txt": {
+   "compound": -0.8098,
+   "neg": 0.11,
+   "neu": 0.829,
+   "pos": 0.061
+  },
+  "2018-08-30_black_coffee_david_guetta_drive_feat_del.txt__Black Coffee & David Guetta - Drive feat. Delilah Montagu__Carlos Hawthorn.txt": {
+   "compound": 0.9513,
+   "neg": 0.044,
+   "neu": 0.843,
+   "pos": 0.113
+  },
+  "2018-09-07_oren_ambarchi_konrad_sprenger_phillip_so.txt__Oren Ambarchi, Konrad Sprenger, Phillip Sollmann - Panama _ Suez__Steph Kretowicz.txt": {
+   "compound": 0.837,
+   "neg": 0.0,
+   "neu": 0.959,
+   "pos": 0.041
+  },
+  "2018-09-28_kode9_burial_fabriclive_100.txt__Kode9 & Burial - Fabriclive 100__Will Lynch.txt": {
+   "compound": 0.9921,
+   "neg": 0.042,
+   "neu": 0.833,
+   "pos": 0.125
+  },
+  "2018-10-10_jason_forrest_fear_city.txt__Jason Forrest - Fear City__holly dicker.txt": {
+   "compound": 0.8825,
+   "neg": 0.126,
+   "neu": 0.751,
+   "pos": 0.123
+  },
+  "2018-11-01_ultrafog_how_those_fires_burned_that_are.txt__Ultrafog - How Those Fires Burned That Are No Longer__Matt McDermott.txt": {
+   "compound": 0.9887,
+   "neg": 0.022,
+   "neu": 0.833,
+   "pos": 0.145
+  },
+  "2018-12-19_vessel_queen_of_golden_dogs.txt__Vessel - Queen Of Golden Dogs__Aine Devaney.txt": {
+   "compound": 0.9944,
+   "neg": 0.035,
+   "neu": 0.843,
+   "pos": 0.122
+  },
+  "2019-02-22_rudolf_c_deep_sea_survivor.txt__Rudolf C - Deep Sea Survivor__Annabel Ross.txt": {
+   "compound": 0.9783,
+   "neg": 0.025,
+   "neu": 0.839,
+   "pos": 0.136
+  },
+  "2019-03-01_angel_ho_death_becomes_her.txt__Angel-Ho - Death Becomes Her__Steph Lee.txt": {
+   "compound": -0.9314,
+   "neg": 0.095,
+   "neu": 0.836,
+   "pos": 0.069
+  },
+  "2019-03-02_loft_ell_oh_eff_tea_too_oh_won_ate.txt__LOFT - Ell Oh Eff Tea Too Oh Won Ate__Nina Posner.txt": {
+   "compound": 0.9917,
+   "neg": 0.043,
+   "neu": 0.821,
+   "pos": 0.137
+  },
+  "2019-03-04_peter_van_hoesen_opal_balance.txt__Peter Van Hoesen - Opal Balance__Andrew Ryce.txt": {
+   "compound": 0.964,
+   "neg": 0.029,
+   "neu": 0.837,
+   "pos": 0.134
+  },
+  "2019-03-04_vtgnike_steals.txt__Vtgnike - Steals__Ryan Keeling.txt": {
+   "compound": 0.9793,
+   "neg": 0.057,
+   "neu": 0.829,
+   "pos": 0.114
+  },
+  "2019-03-21_gesaffelstein_hyperion.txt__Gesaffelstein - Hyperion__Steph Lee.txt": {
+   "compound": 0.2732,
+   "neg": 0.098,
+   "neu": 0.811,
+   "pos": 0.091
+  },
+  "2019-04-17_kr_z_mantra.txt__Kr!z ‎- Mantra__Matt Unicomb.txt": {
+   "compound": 0.9897,
+   "neg": 0.005,
+   "neu": 0.855,
+   "pos": 0.139
+  },
+  "2019-04-25_minimal_violence_indreams.txt__Minimal Violence - InDreams__Steph Lee.txt": {
+   "compound": -0.9666,
+   "neg": 0.122,
+   "neu": 0.801,
+   "pos": 0.077
+  },
+  "2019-04-26_sote_parallel_persia.txt__Sote - Parallel Persia__Tom Faber.txt": {
+   "compound": 0.9955,
+   "neg": 0.032,
+   "neu": 0.84,
+   "pos": 0.128
+  },
+  "2019-05-17_la_fraicheur_weltschmerz.txt__La Fraicheur - Weltschmerz__Annabel Ross.txt": {
+   "compound": -0.8185,
+   "neg": 0.106,
+   "neu": 0.832,
+   "pos": 0.062
+  },
+  "2019-05-28_tim_hecker_anoyo.txt__Tim Hecker - Anoyo__Layla Fassa.txt": {
+   "compound": 0.8356,
+   "neg": 0.046,
+   "neu": 0.886,
+   "pos": 0.068
+  },
+  "2019-06-10_dj_marcelle_another_nice_mess_one_place_.txt__DJ Marcelle _ Another Nice Mess - One Place For The First Time__Will Lynch.txt": {
+   "compound": 0.9166,
+   "neg": 0.044,
+   "neu": 0.877,
+   "pos": 0.079
+  },
+  "2019-06-26_mort_garson_mother_earth_s_plantasia.txt__Mort Garson ‎- Mother Earth's Plantasia__Maya-Roisin Slater.txt": {
+   "compound": 0.9956,
+   "neg": 0.027,
+   "neu": 0.859,
+   "pos": 0.113
+  },
+  "2019-07-26_antwood_delphi.txt__Antwood - Delphi__Steph Lee.txt": {
+   "compound": 0.9063,
+   "neg": 0.069,
+   "neu": 0.836,
+   "pos": 0.095
+  },
+  "2019-07-27_rewind_lindstr_m_i_feel_space.txt__Rewind_ Lindstrøm ‎- I Feel Space__Annabel Ross.txt": {
+   "compound": 0.9977,
+   "neg": 0.016,
+   "neu": 0.849,
+   "pos": 0.135
+  },
+  "2019-08-05_patrice_rushen_remind_me_the_classic_ele.txt__Patrice Rushen - Remind Me_ The Classic Elektra Recordings 1978-1984__Layla Fassa.txt": {
+   "compound": 0.9875,
+   "neg": 0.028,
+   "neu": 0.887,
+   "pos": 0.086
+  },
+  "2019-08-15_sadaf_history_of_heat.txt__SADAF - History Of Heat__Layla Fassa.txt": {
+   "compound": 0.8004,
+   "neg": 0.078,
+   "neu": 0.842,
+   "pos": 0.08
+  },
+  "2019-09-05_ariel_zetina_shell.txt__Ariel Zetina - Shell__Andrew Ryce.txt": {
+   "compound": 0.6705,
+   "neg": 0.055,
+   "neu": 0.837,
+   "pos": 0.108
+  },
+  "2019-09-10_tony_g_t_o_n_y_.txt__Tony G - T.O.N.Y.__Andrew Ryce.txt": {
+   "compound": 0.8271,
+   "neg": 0.032,
+   "neu": 0.88,
+   "pos": 0.088
+  },
+  "2019-09-16_bergsonist_femme.txt__Bergsonist - Femme__Kiana Mickles.txt": {
+   "compound": 0.9118,
+   "neg": 0.0,
+   "neu": 0.854,
+   "pos": 0.146
+  },
+  "2019-10-04_leila_samir_no_music_ep.txt__Leila Samir - No Music EP__Kiana Mickles.txt": {
+   "compound": 0.9565,
+   "neg": 0.07,
+   "neu": 0.726,
+   "pos": 0.204
+  },
+  "2019-10-07_charli_xcx_and_christine_and_the_queens_.txt__Charli XCX and Christine And The Queens - Gone (Happy Nina Kraviz Mix)__Annabel Ross.txt": {
+   "compound": 0.9604,
+   "neg": 0.029,
+   "neu": 0.807,
+   "pos": 0.163
+  },
+  "2019-10-16_mars89_successor_project.txt__Mars89 - Successor Project__Andrew Ryce.txt": {
+   "compound": 0.7469,
+   "neg": 0.047,
+   "neu": 0.879,
+   "pos": 0.073
+  },
+  "2019-10-17_blawan_many_many_pings.txt__Blawan - Many Many Pings__Ryan Keeling.txt": {
+   "compound": 0.9298,
+   "neg": 0.048,
+   "neu": 0.846,
+   "pos": 0.106
+  },
+  "2019-10-17_mosca_touchie_riddim.txt__Mosca - Touchie Riddim__Andrew Ryce.txt": {
+   "compound": -0.9112,
+   "neg": 0.185,
+   "neu": 0.706,
+   "pos": 0.109
+  },
+  "2019-10-19_rewind_dhs_house_of_god.txt__Rewind_ DHS - House Of God__Kirk Degiorgio.txt": {
+   "compound": 0.9961,
+   "neg": 0.029,
+   "neu": 0.87,
+   "pos": 0.101
+  },
+  "2019-10-29_ixindamix_libertine_traditions_12.txt__Ixindamix - Libertine Traditions 12__Max Graef Lakin.txt": {
+   "compound": 0.8957,
+   "neg": 0.009,
+   "neu": 0.897,
+   "pos": 0.094
+  },
+  "2019-11-01_quest_onmarc_uprising.txt__Quest_onmarc - Uprising__Kiana Mickles.txt": {
+   "compound": -0.25,
+   "neg": 0.047,
+   "neu": 0.924,
+   "pos": 0.029
+  },
+  "2019-11-04_omma_1905.txt__Omma - 1905__Aaron Coultate.txt": {
+   "compound": 0.9924,
+   "neg": 0.042,
+   "neu": 0.797,
+   "pos": 0.162
+  },
+  "2019-11-04_pinch_trim_that_wasn_t_it.txt__Pinch & Trim - That Wasn't It__Jemima Skala.txt": {
+   "compound": 0.9796,
+   "neg": 0.02,
+   "neu": 0.835,
+   "pos": 0.144
+  },
+  "2019-12-05_dro_carey_act_like_you_re_home_hemispher.txt__Dro Carey - Act Like You're Home _ Hemisphere__Amber De Luca-Tao.txt": {
+   "compound": 0.5553,
+   "neg": 0.043,
+   "neu": 0.882,
+   "pos": 0.075
+  },
+  "2020-01-30_jovonn_hesperia_soul_remixes.txt__Jovonn - Hesperia Soul Remixes__Ryan Keeling.txt": {
+   "compound": 0.9635,
+   "neg": 0.039,
+   "neu": 0.862,
+   "pos": 0.099
+  },
+  "2020-01-31_four_tet_baby.txt__Four Tet - Baby__Katie Thomas.txt": {
+   "compound": 0.9716,
+   "neg": 0.03,
+   "neu": 0.796,
+   "pos": 0.174
+  },
+  "2020-03-26_martyn_sfx_efx.txt__Martyné - SFX_EFX__Elissa Stolman.txt": {
+   "compound": 0.8176,
+   "neg": 0.0,
+   "neu": 0.942,
+   "pos": 0.058
+  },
+  "2020-04-24_mike_parker_the_devil_s_curators_vol_1_.txt__Mike Parker – The Devil's Curators Vol. 1__Carlos Hawthorn.txt": {
+   "compound": 0.9625,
+   "neg": 0.034,
+   "neu": 0.858,
+   "pos": 0.108
+  },
+  "2020-05-19_kaitlyn_aurelia_smith_the_mosaic_of_tran.txt__Kaitlyn Aurelia Smith - The Mosaic Of Transformation__Andrew Ryce.txt": {
+   "compound": 0.9896,
+   "neg": 0.0,
+   "neu": 0.867,
+   "pos": 0.133
+  },
+  "2020-05-22_lotic_burn_a_print.txt__Lotic - Burn A Print__Andrew Ryce.txt": {
+   "compound": -0.3008,
+   "neg": 0.053,
+   "neu": 0.917,
+   "pos": 0.03
+  },
+  "2020-05-27_jayda_g_both_of_us_.txt__Jayda G - Both Of Us__Kiana Mickles.txt": {
+   "compound": 0.7904,
+   "neg": 0.0,
+   "neu": 0.922,
+   "pos": 0.078
+  },
+  "2020-05-27_n_dia_n_o_fales_nela_que_a_mentes.txt__Nídia - Não Fales Nela Que A Mentes__Andrew Ryce.txt": {
+   "compound": 0.9904,
+   "neg": 0.047,
+   "neu": 0.822,
+   "pos": 0.131
+  },
+  "2020-07-04_rewind_sade_surrender_your_love_kenny_la.txt__Rewind_ Sade - Surrender Your Love (Kenny Larkin Remix)__Matt McDermott.txt": {
+   "compound": 0.9682,
+   "neg": 0.027,
+   "neu": 0.887,
+   "pos": 0.086
+  },
+  "2020-07-27_kate_nv_room_for_the_moon_lp.txt__Kate NV - Room For The Moon LP__Matt McDermott.txt": {
+   "compound": 0.9957,
+   "neg": 0.042,
+   "neu": 0.826,
+   "pos": 0.132
+  },
+  "2020-08-14_rewind_cece_peniston_finally_.txt__Rewind_ CeCe Peniston - Finally__Michelle Ulor.txt": {
+   "compound": 0.9864,
+   "neg": 0.018,
+   "neu": 0.88,
+   "pos": 0.101
+  },
+  "2020-09-02_sevdaliza_shabrang.txt__Sevdaliza - Shabrang__Kiana Mickles.txt": {
+   "compound": -0.8087,
+   "neg": 0.18,
+   "neu": 0.745,
+   "pos": 0.075
+  },
+  "2020-09-03_moma_ready_deep_technik.txt__MoMa Ready - Deep Technik__Will Lynch.txt": {
+   "compound": 0.9537,
+   "neg": 0.037,
+   "neu": 0.842,
+   "pos": 0.121
+  },
+  "2020-09-25_dj_jm_nasty_but_attractive_.txt__DJ JM - Nasty, But Attractive__Jasmine Kent-Smith.txt": {
+   "compound": 0.9756,
+   "neg": 0.038,
+   "neu": 0.8,
+   "pos": 0.162
+  },
+  "2020-10-01_chris_korda_apologize_to_the_future_.txt__Chris Korda - Apologize To The Future__Richard Akingbehin.txt": {
+   "compound": 0.9157,
+   "neg": 0.078,
+   "neu": 0.808,
+   "pos": 0.114
+  },
+  "2020-11-30_bicep_saku_feat_clara_la_san.txt__Bicep - Saku feat. Clara La San__Jasmine Kent-Smith.txt": {
+   "compound": 0.8968,
+   "neg": 0.023,
+   "neu": 0.866,
+   "pos": 0.11
+  },
+  "2020-12-04_george_riley_trixxx.txt__George Riley - TRIXXX__Jasmine Kent-Smith.txt": {
+   "compound": 0.9809,
+   "neg": 0.012,
+   "neu": 0.826,
+   "pos": 0.162
+  },
+  "2020-12-09_cecile_believe_plucking_a_cherry_from_th.txt__Cecile Believe - Plucking A Cherry From The Void__Maya-Roisin Slater.txt": {
+   "compound": 0.8993,
+   "neg": 0.058,
+   "neu": 0.826,
+   "pos": 0.116
+  },
+  "2021-01-06_niknak_bashi.txt__NikNak - Bashi__Michelle Ulor.txt": {
+   "compound": 0.984,
+   "neg": 0.013,
+   "neu": 0.814,
+   "pos": 0.173
+  },
+  "2021-01-21_teresa_winter_woman_a_come.txt__Teresa Winter - Woman A Come__Richard Akingbehin.txt": {
+   "compound": -0.946,
+   "neg": 0.231,
+   "neu": 0.686,
+   "pos": 0.083
+  },
+  "2021-02-17_shawn_rudiman_flow_state.txt__Shawn Rudiman - Flow State__Andrew Ryce.txt": {
+   "compound": 0.9983,
+   "neg": 0.013,
+   "neu": 0.812,
+   "pos": 0.176
+  },
+  "2021-03-01_p_jam_x_d_o_k_funky_nandos.txt__P Jam x D.O.K. - Funky Nandos__Michelle Ulor.txt": {
+   "compound": -0.765,
+   "neg": 0.142,
+   "neu": 0.814,
+   "pos": 0.043
+  },
+  "2021-03-03_marie_davidson_l_il_nu_c_est_parce_que_j.txt__Marie Davidson & L'Œil Nu - C'est Parce Que J'm'en Fous (Jlin Remix)__Kiana Mickles.txt": {
+   "compound": 0.9217,
+   "neg": 0.015,
+   "neu": 0.835,
+   "pos": 0.15
+  },
+  "2021-03-16_despina_data_soft.txt__Despina - Data Soft__Michelle Ulor.txt": {
+   "compound": 0.0258,
+   "neg": 0.058,
+   "neu": 0.874,
+   "pos": 0.068
+  },
+  "2021-04-20_eycee_x_chal_achtig.txt__EYCEE x CHALÉ - Achtig__Andrew Ryce.txt": {
+   "compound": 0.0147,
+   "neg": 0.075,
+   "neu": 0.85,
+   "pos": 0.075
+  },
+  "2021-05-10_jossy_mitsu_planet_j.txt__Jossy Mitsu - Planet J__Henry Ivry.txt": {
+   "compound": -0.0314,
+   "neg": 0.028,
+   "neu": 0.938,
+   "pos": 0.033
+  },
+  "2021-05-21_elkka_euphoric_melodies.txt__Elkka - Euphoric Melodies__Andrew Ryce.txt": {
+   "compound": 0.9943,
+   "neg": 0.032,
+   "neu": 0.758,
+   "pos": 0.21
+  },
+  "2021-06-02_james_ginzburg_crystallise_a_frozen_eye.txt__James Ginzburg - crystallise, a frozen eye__Kiana Mickles.txt": {
+   "compound": 0.9963,
+   "neg": 0.039,
+   "neu": 0.828,
+   "pos": 0.133
+  },
+  "2021-06-22_steevio_cynefin.txt__Steevio - Cynefin__Henry Ivry.txt": {
+   "compound": 0.7425,
+   "neg": 0.035,
+   "neu": 0.881,
+   "pos": 0.084
+  },
+  "2021-06-24_greentea_peng_man_made.txt__Greentea Peng - Man Made__Fred Garratt-Stanley.txt": {
+   "compound": 0.989,
+   "neg": 0.049,
+   "neu": 0.826,
+   "pos": 0.125
+  },
+  "2021-08-04_billie_eilish_oxytocin.txt__Billie Eilish - Oxytocin__Andrew Ryce.txt": {
+   "compound": 0.6593,
+   "neg": 0.064,
+   "neu": 0.778,
+   "pos": 0.158
+  },
+  "2021-08-16_kedr_livanskiy_stars_light_up.txt__Kedr Livanskiy - Stars Light Up__Connor Duffey.txt": {
+   "compound": 0.3064,
+   "neg": 0.015,
+   "neu": 0.948,
+   "pos": 0.037
+  },
+  "2021-09-09_little_simz_sometimes_i_might_be_introve.txt__Little Simz - Sometimes I Might Be Introvert__Fred Garratt-Stanley.txt": {
+   "compound": 0.9914,
+   "neg": 0.049,
+   "neu": 0.814,
+   "pos": 0.137
+  },
+  "2021-10-15_jackson_ryland_seafoam_simulator.txt__Jackson Ryland - Seafoam Simulator__Andrew Ryce.txt": {
+   "compound": 0.1875,
+   "neg": 0.044,
+   "neu": 0.884,
+   "pos": 0.072
+  },
+  "2022-01-19__3lon_quantum_leaping.txt___3LON - Quantum Leaping__Kiana Mickles.txt": {
+   "compound": -0.8657,
+   "neg": 0.087,
+   "neu": 0.892,
+   "pos": 0.021
+  },
+  "2022-03-16_jacek_sienkiewicz_recognition.txt__Jacek Sienkiewicz - Recognition__Mariia Ustimenko.txt": {
+   "compound": 0.9231,
+   "neg": 0.022,
+   "neu": 0.86,
+   "pos": 0.118
+  },
+  "2022-04-20_gardna_on_that_feat_drs.txt__Gardna - On That feat. DRS__Fred Garratt-Stanley.txt": {
+   "compound": 0.7964,
+   "neg": 0.0,
+   "neu": 0.92,
+   "pos": 0.08
+  },
+  "2022-04-28_denise_rabe_the_monkey_and_the_cat.txt__Denise Rabe - The Monkey And The Cat__Henry Ivry.txt": {
+   "compound": 0.8834,
+   "neg": 0.064,
+   "neu": 0.85,
+   "pos": 0.086
+  },
+  "2022-06-02_lila_tirando_a_violeta_desire_path.txt__Lila Tirando a Violeta - Desire Path__Sophie McNulty.txt": {
+   "compound": 0.9968,
+   "neg": 0.083,
+   "neu": 0.739,
+   "pos": 0.178
+  },
+  "2022-07-09_ron_trent_presents_warm_what_do_the_star.txt__Ron Trent presents WARM - What Do The Stars Say To You__Annabel Ross.txt": {
+   "compound": 0.9992,
+   "neg": 0.008,
+   "neu": 0.832,
+   "pos": 0.16
+  },
+  "2022-09-16_dj_gigola_gigi_groove.txt__DJ Gigola - Gigi Groove__Andrew Ryce.txt": {
+   "compound": 0.1901,
+   "neg": 0.069,
+   "neu": 0.87,
+   "pos": 0.061
+  },
+  "2022-10-11_shygirl_nymph.txt__Shygirl - Nymph__Kiana Mickles.txt": {
+   "compound": 0.9987,
+   "neg": 0.041,
+   "neu": 0.807,
+   "pos": 0.153
+  },
+  "2022-11-03_steffi_the_red_hunter.txt__Steffi - The Red Hunter__Henry Ivry.txt": {
+   "compound": 0.9847,
+   "neg": 0.034,
+   "neu": 0.859,
+   "pos": 0.107
+  },
+  "2022-12-01_phil_evans_goin_.txt__Phil Evans - Goin'__Henry Ivry.txt": {
+   "compound": 0.1115,
+   "neg": 0.033,
+   "neu": 0.915,
+   "pos": 0.051
+  },
+  "2023-01-04_van_boom_prosthetics.txt__Van Boom - Prosthetics__adelaide de cerjat.txt": {
+   "compound": -0.8135,
+   "neg": 0.088,
+   "neu": 0.834,
+   "pos": 0.077
+  },
+  "2023-01-13_ramzi_hyphea.txt__RAMZi - hyphea__Henry Ivry.txt": {
+   "compound": 0.9285,
+   "neg": 0.049,
+   "neu": 0.881,
+   "pos": 0.07
+  },
+  "2023-04-07_yaeji_with_a_hammer.txt__Yaeji - With A Hammer__Sophie McNulty.txt": {
+   "compound": 0.8864,
+   "neg": 0.099,
+   "neu": 0.782,
+   "pos": 0.119
+  },
+  "2023-04-10_physical_therapy_my_experience.txt__Physical Therapy - My Experience__Kiana Mickles.txt": {
+   "compound": 0.9816,
+   "neg": 0.02,
+   "neu": 0.883,
+   "pos": 0.097
+  },
+  "2023-06-01_thrills_in_41_primal_x_01.txt__Thrills In +41  - PRIMAL X 01__Andrew Ryce.txt": {
+   "compound": 0.9747,
+   "neg": 0.046,
+   "neu": 0.806,
+   "pos": 0.148
+  },
+  "2023-06-14__me_black_coffee_the_rapture_pt_iii.txt__&ME & Black Coffee - The Rapture Pt.III__Andrew Ryce.txt": {
+   "compound": 0.8126,
+   "neg": 0.02,
+   "neu": 0.895,
+   "pos": 0.084
+  },
+  "2023-06-15_laksa_body_score.txt__Laksa - Body Score__Sophie McNulty.txt": {
+   "compound": 0.9875,
+   "neg": 0.033,
+   "neu": 0.819,
+   "pos": 0.148
+  },
+  "2023-07-19_maral_setar_rock.txt__Maral - setar rock__Ted Davis.txt": {
+   "compound": 0.6652,
+   "neg": 0.0,
+   "neu": 0.941,
+   "pos": 0.059
+  },
+  "2023-09-01_myst_milano_beyond_the_uncanny_valley.txt__myst milano. - Beyond the Uncanny Valley__Dash Lewis.txt": {
+   "compound": 0.9934,
+   "neg": 0.034,
+   "neu": 0.829,
+   "pos": 0.137
+  },
+  "2023-09-07_tirzah_trip9love_.txt__Tirzah - trip9love..._____Kiana Mickles.txt": {
+   "compound": 0.9982,
+   "neg": 0.062,
+   "neu": 0.783,
+   "pos": 0.155
+  },
+  "2023-09-14_aunty_rayzor_viral_wreckage.txt__Aunty Rayzor - Viral Wreckage__Nyshka Chandran.txt": {
+   "compound": 0.9848,
+   "neg": 0.086,
+   "neu": 0.791,
+   "pos": 0.123
+  },
+  "2023-10-09_loraine_james_gentle_confrontation.txt__Loraine James - Gentle Confrontation__Miguel Otárola.txt": {
+   "compound": -0.3283,
+   "neg": 0.105,
+   "neu": 0.819,
+   "pos": 0.076
+  },
+  "2023-12-14_b_ai_back_to.txt__B.AI - Back To__Henry Ivry.txt": {
+   "compound": 0.9475,
+   "neg": 0.028,
+   "neu": 0.844,
+   "pos": 0.129
+  },
+  "2024-03-05_chromeo_adult_contemporary.txt__Chromeo - Adult Contemporary__Katie Thomas.txt": {
+   "compound": 0.9574,
+   "neg": 0.032,
+   "neu": 0.882,
+   "pos": 0.086
+  },
+  "2024-03-27_gesloten_cirkel_i_live_in_the_midwest.txt__Gesloten Cirkel - I Live In The Midwest__Erin Margaret Day.txt": {
+   "compound": 0.9886,
+   "neg": 0.016,
+   "neu": 0.879,
+   "pos": 0.105
+  },
+  "2024-05-17_demdike_stare_x_dolo_percussion_dolo_ds.txt__Demdike Stare x Dolo Percussion - DOLO DS__Joshua Minsoo Kim.txt": {
+   "compound": 0.9737,
+   "neg": 0.038,
+   "neu": 0.874,
+   "pos": 0.089
+  },
+  "2024-06-07_charli_xcx_brat.txt__Charli XCX - BRAT__Gio Santiago.txt": {
+   "compound": 0.9945,
+   "neg": 0.061,
+   "neu": 0.813,
+   "pos": 0.126
+  },
+  "2024-07-04__solpara_melancholy_sabotage.txt__Solpara - Melancholy Sabotage__Joseph Francis.txt": {
+   "compound": -0.9508,
+   "neg": 0.131,
+   "neu": 0.76,
+   "pos": 0.109
+  }
+ },
+ "reviews": [
+  {
+   "compound": 0.9259,
+   "neg": 0.044,
+   "neu": 0.591,
+   "pos": 0.365
+  },
+  {
+   "compound": -0.4019,
+   "neg": 0.31,
+   "neu": 0.69,
+   "pos": 0.0
+  },
+  {
+   "compound": 0.0,
+   "neg": 0.0,
+   "neu": 1.0,
+   "pos": 0.0
+  },
+  {
+   "compound": 0.8957,
+   "neg": 0.061,
+   "neu": 0.608,
+   "pos": 0.331
+  },
+  {
+   "compound": 0.6249,
+   "neg": 0.0,
+   "neu": 0.0,
+   "pos": 1.0
+  }
+ ],
+ "sentences": [
+  {
+   "compound": 0.5859,
+   "neg": 0.0,
+   "neu": 0.513,
+   "pos": 0.487
+  },
+  {
+   "compound": -0.4717,
+   "neg": 0.381,
+   "neu": 0.619,
+   "pos": 0.0
+  },
+  {
+   "compound": -0.4717,
+   "neg": 0.434,
+   "neu": 0.566,
+   "pos": 0.0
+  },
+  {
+   "compound": 0.3089,
+   "neg": 0.0,
+   "neu": 0.639,
+   "pos": 0.361
+  },
+  {
+   "compound": 0.624,
+   "neg": 0.0,
+   "neu": 0.55,
+   "pos": 0.45
+  },
+  {
+   "compound": -0.4576,
+   "neg": 0.374,
+   "neu": 0.626,
+   "pos": 0.0
+  },
+  {
+   "compound": -0.3415,
+   "neg": 0.325,
+   "neu": 0.675,
+   "pos": 0.0
+  },
+  {
+   "compound": 0.3832,
+   "neg": 0.0,
+   "neu": 0.605,
+   "pos": 0.395
+  },
+  {
+   "compound": -0.3804,
+   "neg": 0.393,
+   "neu": 0.607,
+   "pos": 0.0
+  },
+  {
+   "compound": -0.4939,
+   "neg": 0.317,
+   "neu": 0.534,
+   "pos": 0.149
+  },
+  {
+   "compound": 0.34,
+   "neg": 0.0,
+   "neu": 0.714,
+   "pos": 0.286
+  },
+  {
+   "compound": -0.3182,
+   "neg": 0.277,
+   "neu": 0.723,
+   "pos": 0.0
+  },
+  {
+   "compound": 0.5719,
+   "neg": 0.0,
+   "neu": 0.709,
+   "pos": 0.291
+  },
+  {
+   "compound": -0.8316,
+   "neg": 0.315,
+   "neu": 0.685,
+   "pos": 0.0
+  },
+  {
+   "compound": 0.0,
+   "neg": 0.0,
+   "neu": 1.0,
+   "pos": 0.0
+  },
+  {
+   "compound": 0.6369,
+   "neg": 0.0,
+   "neu": 0.625,
+   "pos": 0.375
+  },
+  {
+   "compound": 0.6249,
+   "neg": 0.0,
+   "neu": 0.494,
+   "pos": 0.506
+  },
+  {
+   "compound": 0.3818,
+   "neg": 0.0,
+   "neu": 0.606,
+   "pos": 0.394
+  },
+  {
+   "compound": 0.3818,
+   "neg": 0.0,
+   "neu": 0.536,
+   "pos": 0.464
+  },
+  {
+   "compound": 0.3818,
+   "neg": 0.0,
+   "neu": 0.536,
+   "pos": 0.464
+  },
+  {
+   "compound": 0.2023,
+   "neg": 0.213,
+   "neu": 0.515,
+   "pos": 0.272
+  },
+  {
+   "compound": 0.6239,
+   "neg": 0.0,
+   "neu": 0.328,
+   "pos": 0.672
+  },
+  {
+   "compound": -0.6369,
+   "neg": 0.634,
+   "neu": 0.366,
+   "pos": 0.0
+  },
+  {
+   "compound": 0.7438,
+   "neg": 0.0,
+   "neu": 0.487,
+   "pos": 0.513
+  },
+  {
+   "compound": 0.4019,
+   "neg": 0.0,
+   "neu": 0.597,
+   "pos": 0.403
+  },
+  {
+   "compound": -0.1027,
+   "neg": 0.318,
+   "neu": 0.682,
+   "pos": 0.0
+  },
+  {
+   "compound": 0.0,
+   "neg": 0.0,
+   "neu": 1.0,
+   "pos": 0.0
+  },
+  {
+   "compound": 0.0,
+   "neg": 0.0,
+   "neu": 0.0,
+   "pos": 0.0
+  }
+ ]
+}

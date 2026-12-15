@@ -1,0 +1,3 @@
+Processed 0 reviews
+Total POS-tagged tokens: 0
+Tokens with non-zero lexicon sentiment: 0

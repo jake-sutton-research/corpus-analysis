@@ -1,0 +1,17 @@
+usage: stat_tester.py [-h] [--txt-dir TXT_DIR] [--csv CSV] [--corpus CORPUS]
+                      [--outdir OUTDIR] [--run {A,B,C} [{A,B,C} ...]]
+                      [--save-tables] [--plots] [--log LOG]
+
+RA Review Analysis Runner
+
+options:
+  -h, --help            show this help message and exit
+  --txt-dir TXT_DIR
+  --csv CSV
+  --corpus CORPUS
+  --outdir OUTDIR
+  --run {A,B,C} [{A,B,C} ...]
+                        Which parts to run
+  --save-tables         (kept for backwards-compat; tables are always saved)
+  --plots               Save basic PNG plots
+  --log LOG             Logging level (DEBUG, INFO, WARNING, ERROR)

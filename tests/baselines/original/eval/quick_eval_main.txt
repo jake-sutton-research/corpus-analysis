@@ -1,0 +1,26 @@
+
+=== Quick evaluation on the 300 gold reviews ===
+Spearman’s ρ :  0.4001
+Kendall  τ   :  0.2928
+Pearson   r  :  0.4083
+RMSE         :  0.3701
+MAE          :  0.3020
+R²           : -0.9967
+neg_recall   :  0.7778
+pos_recall   :  0.7083
+Saturation   :   0.00%  (|doc compound| ≥ 0.95)
+Tie-rate     :   0.01%  (|Δ doc compound| < 0.0001)
+Sentence-sat :   7.73%  (|sent compound| ≥ 0.95)
+ per-doc sat : median= 0.00%  IQR=[ 0.00%, 12.50%]
+
+Top 10 reviews with largest |human − model| differences:
+ 2003-08-31_past_present_mixed_by_hipp_e_tony.txt__Past & Present mixed by Hipp-e & Tony__Antonella Sirec.txt  human=+0.700  model=-0.302  Δ=-1.002
+ 2019-07-27_rewind_lindstr_m_i_feel_space.txt__Rewind_ Lindstrøm ‎- I Feel Space__Annabel Ross.txt  human=+0.500  model=-0.478  Δ=-0.978
+ 2023-01-13_ramzi_hyphea.txt__RAMZi - hyphea__Henry Ivry.txt  human=+0.700  model=-0.274  Δ=-0.974
+ 2024-07-04__solpara_melancholy_sabotage.txt__Solpara - Melancholy Sabotage__Joseph Francis.txt  human=+0.500  model=-0.440  Δ=-0.940
+ 2019-06-26_mort_garson_mother_earth_s_plantasia.txt__Mort Garson ‎- Mother Earth's Plantasia__Maya-Roisin Slater.txt  human=+0.600  model=-0.322  Δ=-0.922
+ 2020-08-14_rewind_cece_peniston_finally_.txt__Rewind_ CeCe Peniston - Finally__Michelle Ulor.txt  human=+0.600  model=-0.270  Δ=-0.870
+ 2012-02-17_grimes_visions.txt__Grimes - Visions__Andrew Ryce.txt  human=+0.400  model=-0.465  Δ=-0.865
+ 2023-01-04_van_boom_prosthetics.txt__Van Boom - Prosthetics__adelaide de cerjat.txt  human=+0.500  model=-0.364  Δ=-0.864
+ 2022-04-28_denise_rabe_the_monkey_and_the_cat.txt__Denise Rabe - The Monkey And The Cat__Henry Ivry.txt  human=+0.500  model=-0.305  Δ=-0.805
+ 2003-11-09_reflections_paul_van_dyk.txt__Reflections - Paul van Dyk__Antonella Sirec.txt  human=+0.900  model=+0.131  Δ=-0.769

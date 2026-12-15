@@ -1,0 +1,8 @@
+Error parsing response for 'track': Expecting value: line 1 column 1 (char 0)
+Response content: no json here
+Evaluated 'music': category = medium, weight = 1.5
+Evaluated 'album': category = medium, weight = 1.5
+Evaluated 'trio': category = weakest, weight = 1.0
+Error parsing response for 'organ': Expecting value: line 1 column 1 (char 0)
+Response content: no json here
+Completed classification for all subject nouns.

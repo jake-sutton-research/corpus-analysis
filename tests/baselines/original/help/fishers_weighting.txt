@@ -1,0 +1,34 @@
+usage: fishers_weighting.py [-h] [--kfold KFOLD] [--seed SEED]
+                            [--dmse_pairs DMSE_PAIRS] [--kmin KMIN]
+                            [--kmax KMAX] [--ksteps KSTEPS] [--mgrid MGRID]
+                            [--post_scale_z_min POST_SCALE_Z_MIN]
+                            [--post_scale_z_max POST_SCALE_Z_MAX]
+                            [--post_scale_z_steps POST_SCALE_Z_STEPS]
+                            [--w_rmse W_RMSE] [--w_mae W_MAE]
+                            [--w_sign_miss W_SIGN_MISS] [--w_log_k W_LOG_K]
+                            [--w_spread W_SPREAD] [--topn TOPN]
+                            [--export EXPORT]
+
+Optimise Fisher-weight u = tanh(atanh(c) * (a * σ(k*(eval_sents - m)))) for
+Kendall’s τ with soft guardrails and z-post-scale.
+
+options:
+  -h, --help            show this help message and exit
+  --kfold KFOLD
+  --seed SEED
+  --dmse_pairs DMSE_PAIRS
+  --kmin KMIN
+  --kmax KMAX
+  --ksteps KSTEPS       number of steps inclusive between kmin..kmax
+  --mgrid MGRID         comma-separated m values
+  --post_scale_z_min POST_SCALE_Z_MIN
+  --post_scale_z_max POST_SCALE_Z_MAX
+  --post_scale_z_steps POST_SCALE_Z_STEPS
+  --w_rmse W_RMSE
+  --w_mae W_MAE
+  --w_sign_miss W_SIGN_MISS
+  --w_log_k W_LOG_K
+  --w_spread W_SPREAD
+  --topn TOPN
+  --export EXPORT       Optional JSON export of the chosen parameters and
+                        metrics

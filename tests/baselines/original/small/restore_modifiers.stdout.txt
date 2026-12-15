@@ -1,0 +1,3 @@
+found 306 modifier rows in vader_custom_lexicon.txt
+✔  0 rows updated
+➕  0 new rows added

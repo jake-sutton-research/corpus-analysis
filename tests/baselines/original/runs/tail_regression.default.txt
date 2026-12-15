@@ -1,0 +1,113 @@
+
+=== JOINT pcb → tail(asym) → affine_tied (full-data report) ===
+ pcb params       : c=0.710000, mc=0.560000, me=1.000000
+ tail params      : c_tail=0.930000, m_mid=1.002000, m_pos=1.060000, m_neg=0.980000
+ affine (tied)    : a=0.560000, b=0.297652
+
+--- Full-data predictive metrics (rich) ---
+ R2            : 0.162033
+ ExplVar       : 0.162033
+ RMSE          : 0.240604
+ MAE           : 0.184096
+ MedAE         : 0.151752
+ MaxAE         : 0.874466
+ ME            : -0.000000
+ MedE          : 0.045423
+ ErrQ10        : -0.336643
+ ErrQ90        : 0.255123
+ Pct|E|<=0.05  : 0.175084
+ Pct|E|<=0.10  : 0.360269
+ Pct|E|<=0.20  : 0.659933
+ Pearson       : 0.415165
+ Spearman      : 0.415872
+ Kendall       : 0.304293
+ CCC           : 0.237035
+ CalSlope      : 1.324151
+ CalIntercept  : -0.106304
+ VarRatio      : 0.098303
+ SignAgree     : 0.865320
+
+--- Full-data magnitude & symmetry diagnostics (on u) ---
+ dmse_mag         : 0.075391
+ spread_ratio_abs : 0.667119
+ k_pair (|Δu|→|Δy|): 1.209440
+ pen_u_sym(|u|)   : 0.047277   # lower = more symmetric
+
+--- Cross-validated means (objective space) ---
+ R2                     : 0.108036
+ RMSE                   : 0.241862
+ MAE                    : 0.186269
+ MedAE                  : 0.148215
+ MaxAE                  : 0.639716
+ ME                     : 0.003334
+ MedE                   : 0.046006
+ ErrQ10                 : -0.267026
+ ErrQ90                 : 0.254203
+ Pct|E|<=0.05           : 0.171914
+ Pct|E|<=0.10           : 0.358179
+ Pct|E|<=0.20           : 0.657562
+ Pearson                : 0.423407
+ Spearman               : 0.417616
+ Kendall                : 0.317546
+ CCC                    : 0.228124
+ ExplVar                : 0.151329
+ CalSlope               : 1.430208
+ CalIntercept           : -0.139887
+ VarRatio               : 0.109198
+ SignAgree              : 0.864660
+ dmse_mag               : 0.073827
+ k_pair                 : 1.206291
+ spread_ratio_abs       : 0.704993
+ pen_u_sym              : 0.038650
+ TailGap | |Q10|-|Q90| | : 0.012823
+ Objective (CV)          : 3.150466
+
+=== LEGACY: pcb → fixed affine (full-data report) ===
+ pcb params       : c=0.710000, mc=0.547000, me=1.000000
+ affine (fixed)   : a=0.511832, b=0.326401
+
+--- Full-data predictive metrics (rich) [LEGACY] ---
+ R2            : 0.145409
+ ExplVar       : 0.155255
+ RMSE          : 0.242979
+ MAE           : 0.181744
+ MedAE         : 0.141195
+ MaxAE         : 0.905452
+ ME            : -0.026080
+ MedE          : 0.017648
+ ErrQ10        : -0.358017
+ ErrQ90        : 0.230217
+ Pct|E|<=0.05  : 0.202020
+ Pct|E|<=0.10  : 0.373737
+ Pct|E|<=0.20  : 0.653199
+ Pearson       : 0.415184
+ Spearman      : 0.415872
+ Kendall       : 0.304293
+ CCC           : 0.216467
+ CalSlope      : 1.460222
+ CalIntercept  : -0.189010
+ VarRatio      : 0.080843
+ SignAgree     : 0.865320
+
+--- Full-data magnitude & symmetry diagnostics (on u_legacy) ---
+ dmse_mag         : 0.075407
+ spread_ratio_abs : 0.667008
+ k_pair (|Δu|→|Δy|): 1.218802
+ pen_u_sym(|u|)   : 0.015716   # lower = more symmetric
+
+Deployment snippet:
+def pcb_abs(a, c, mc, me):
+    a = np.clip(a, 0.0, 1.0)
+    out = np.where(a <= c, mc*a, mc*c + me*(a-c))
+    den = mc*c + me*(1.0-c); den = max(den, 1e-12)
+    return np.clip(out/den, 0.0, 1.0)
+def apply_pcb(s, c, mc, me): return np.sign(s)*pcb_abs(np.abs(s), c, mc, me)
+def tail_piece(u, c_tail, m_mid, m_pos, m_neg):
+    u = np.clip(u, -1.0, 1.0); sgn=np.sign(u); a=np.abs(u); mt=np.where(u>=0,m_pos,m_neg)
+    num = np.where(a<=c_tail, m_mid*a, m_mid*c_tail + mt*(a-c_tail))
+    den_pos = max(m_mid*c_tail + m_pos*(1-c_tail), 1e-12)
+    den_neg = max(m_mid*c_tail + m_neg*(1-c_tail), 1e-12)
+    den = np.where(u>=0, den_pos, den_neg)
+    return sgn*np.clip(num/den, 0.0, 1.0)
+def fit_b_tied(y, u, a): return float(np.mean(y) - a*np.mean(u))
+# yhat = a * tail_piece(apply_pcb(s, c, mc, 1.0), c_tail, m_mid, m_pos, m_neg) + b
