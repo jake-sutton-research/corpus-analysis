@@ -1,0 +1,11 @@
+{
+  "strong": {},
+  "medium": {
+    "music": 1.5,
+    "album": 1.5
+  },
+  "weak": {},
+  "weakest": {
+    "trio": 1.0
+  }
+}

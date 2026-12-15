@@ -1,0 +1,45 @@
+usage: magnitude_regression.py [-h] [--kfold KFOLD] [--seed SEED]
+                               [--dmse_pairs DMSE_PAIRS]
+                               [--input_col INPUT_COL] [--pmin PMIN]
+                               [--pmax PMAX] [--psteps PSTEPS] [--add_z_gain]
+                               [--a_min A_MIN] [--a_max A_MAX]
+                               [--a_steps A_STEPS] [--use_convex_blend]
+                               [--bmin BMIN] [--bmax BMAX] [--bsteps BSTEPS]
+                               [--w_dmse W_DMSE] [--w_cmse W_CMSE]
+                               [--w_spread W_SPREAD] [--w_pearson W_PEARSON]
+                               [--w_rmse W_RMSE] [--w_sign_miss W_SIGN_MISS]
+                               [--w_k W_K] [--topn TOPN] [--export EXPORT]
+
+Signed-power with optional z-gain and identity blend: u = (1-β)*tanh(a *
+atanh(sign(u0)*|u0|^p)) + β*u0. Optimizes magnitude alignment while guarding
+spread, Pearson & scale.
+
+options:
+  -h, --help            show this help message and exit
+  --kfold KFOLD
+  --seed SEED
+  --dmse_pairs DMSE_PAIRS
+  --input_col INPUT_COL
+                        Column in CSV with Fisher-weighted compound.
+  --pmin PMIN
+  --pmax PMAX
+  --psteps PSTEPS       Inclusive steps.
+  --add_z_gain          Enable z-space gain a after signed power.
+  --a_min A_MIN
+  --a_max A_MAX
+  --a_steps A_STEPS     Inclusive steps for a-grid.
+  --use_convex_blend    Enable convex blend with identity: u = (1-β)*u_trans +
+                        β*u0.
+  --bmin BMIN           Minimum β in grid (0..1).
+  --bmax BMAX           Maximum β in grid (0..1).
+  --bsteps BSTEPS       Inclusive steps for β-grid.
+  --w_dmse W_DMSE
+  --w_cmse W_CMSE
+  --w_spread W_SPREAD
+  --w_pearson W_PEARSON
+                        Penalty weight on (1 - Pearson r)
+  --w_rmse W_RMSE
+  --w_sign_miss W_SIGN_MISS
+  --w_k W_K             Penalty weight for (log k_pair)^2
+  --topn TOPN
+  --export EXPORT       Write best params + metrics to JSON

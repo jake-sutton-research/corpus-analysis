@@ -1,0 +1,17 @@
+# secrets
+.env
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+# scratch output of test runs
+tests/_tmp/

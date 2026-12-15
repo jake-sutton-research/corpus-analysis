@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "corpus-analysis"
+version = "0.1.0"
+description = "Sentiment and corpus analysis of Resident Advisor electronic music reviews (2002-2024)"
+readme = "README.md"
+requires-python = ">=3.11"
+# Versions below are the ones under which the reference outputs in tests/baselines were captured
+# and under which the committed Part B tables were reproduced. pandas must stay on 2.x:
+# Part C of the analysis runner fails on pandas 3 (see docs/findings.md, E1).
+dependencies = [
+    "numpy==2.2.6",
+    "pandas==2.2.3",
+    "scipy==1.18.1",
+    "statsmodels==0.15.0",
+    "scikit-learn==1.10.0",
+    "optuna==5.1.0",
+    "matplotlib==3.11.2",
+    "spacy==3.8.21",
+    "vaderSentiment==3.3.2",
+    "nltk==3.10.4",
+    "beautifulsoup4==4.15.0",
+    "requests==2.34.2",
+    "openai==3.69.1",
+    "tabulate",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: long-running regression comparisons (grid searches)"]

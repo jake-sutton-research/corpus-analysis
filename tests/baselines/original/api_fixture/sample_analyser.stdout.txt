@@ -1,0 +1,5 @@
+Processed 2003-08-04_spun_tones_max_plowman.txt: Score 6.5
+Processed 2011-06-29_ruby_my_dear_grinkgo.txt: Score 8.0
+Processed 2015-09-17_gwilym_gold_a_paradise.txt: Score 8.0
+Processed 2017-08-04_klaus_cry_tuff_gus_bela.txt: Score 5.0
+Processed 2020-03-26_martyn_sfx_efx.txt: Score 6.5

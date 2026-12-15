@@ -1,0 +1,2270 @@
+{
+ "reviews": [
+  {
+   "input": "This is a brilliant record. The drums are crisp.\n\nThe middle section drags and feels tedious. It is not a disaster, though.\n\nOverall, a wonderful and rewarding album.",
+   "quotes": [],
+   "review": {
+    "compound": 0.11048528315822977,
+    "eval_sents": 5,
+    "neg": 0.2013075920210663,
+    "neu": 0.45186218274984113,
+    "pos": 0.3468302252290925
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.8656864761288245,
+      "neg": 0.0,
+      "neu": 0.488,
+      "pos": 0.512
+     },
+     "text": "This is a brilliant record."
+    },
+    {
+     "count": 4,
+     "multi": 0.3062552637623459,
+     "scores": {
+      "compound": 0.8327609288259749,
+      "neg": 0.0,
+      "neu": 0.536,
+      "pos": 0.464
+     },
+     "text": "The drums are crisp.\n\n"
+    },
+    {
+     "count": 7,
+     "multi": 0.3062552637623459,
+     "scores": {
+      "compound": -0.9999999002576174,
+      "neg": 0.583,
+      "neu": 0.417,
+      "pos": 0.0
+     },
+     "text": "The middle section drags and feels tedious."
+    },
+    {
+     "count": 6,
+     "multi": 0.2552127198019549,
+     "scores": {
+      "compound": -0.9999998830294463,
+      "neg": 0.5,
+      "neu": 0.5,
+      "pos": 0.0
+     },
+     "text": "It is not a disaster, though.\n\n"
+    },
+    {
+     "count": 6,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.9330215256383044,
+      "neg": 0.0,
+      "neu": 0.345,
+      "pos": 0.655
+     },
+     "text": "Overall, a wonderful and rewarding album."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "A dull opener.\n\nNothing here is memorable.",
+   "quotes": [],
+   "review": {
+    "compound": -0.06916606684014873,
+    "eval_sents": 2,
+    "neg": 0.3783184696936608,
+    "neu": 0.42085959618019025,
+    "pos": 0.20082193412614904
+   },
+   "sentences": [
+    {
+     "count": 3,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999999135205249,
+      "neg": 0.667,
+      "neu": 0.333,
+      "pos": 0.0
+     },
+     "text": "A dull opener.\n\n"
+    },
+    {
+     "count": 4,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.8327609288259749,
+      "neg": 0.0,
+      "neu": 0.536,
+      "pos": 0.464
+     },
+     "text": "Nothing here is memorable."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The record was released in 2010.\n\nIt has ten tracks.",
+   "quotes": [],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "The record was released in 2010.\n\n"
+    },
+    {
+     "count": 4,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "It has ten tracks."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "Burial returns with \"Untrue\". The title track is gorgeous, and critics called it \"a masterpiece of mood\".\n\nSome will find it bleak. I found it beautiful.",
+   "quotes": [
+    [
+     20,
+     28,
+     "\"Untrue\""
+    ],
+    [
+     81,
+     104,
+     "\"a masterpiece of mood\""
+    ]
+   ],
+   "review": {
+    "compound": 0.2377536798967679,
+    "eval_sents": 3,
+    "neg": 0.0,
+    "neu": 0.575874562178127,
+    "pos": 0.42412543782187295
+   },
+   "sentences": [
+    {
+     "count": 3,
+     "multi": 0.38281907970293244,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "Burial returns with \"Untrue\"."
+    },
+    {
+     "count": 13,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.7895302019728736,
+      "neg": 0.0,
+      "neu": 0.5866372239747634,
+      "pos": 0.4133627760252366
+     },
+     "text": "The title track is gorgeous, and critics called it \"a masterpiece of mood\".\n\n"
+    },
+    {
+     "count": 5,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.6599563307729222,
+      "neg": 0.0,
+      "neu": 0.69,
+      "pos": 0.31
+     },
+     "text": "Some will find it bleak."
+    },
+    {
+     "count": 4,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.9038009299231807,
+      "neg": 0.0,
+      "neu": 0.417,
+      "pos": 0.583
+     },
+     "text": "I found it beautiful."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "Great.",
+   "quotes": [],
+   "review": {
+    "compound": 0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 1.0
+   },
+   "sentences": [
+    {
+     "count": 1,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.999999921430462,
+      "neg": 0.0,
+      "neu": 0.0,
+      "pos": 1.0
+     },
+     "text": "Great."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "This is a brilliant record. The drums are crisp.\n\nThe middle section drags and feels tedious. It is not a disaster, though.\n\nOverall, a wonderful and rewarding album.",
+   "quotes": [],
+   "review": {
+    "compound": 0.11048528315822977,
+    "eval_sents": 5,
+    "neg": 0.2013075920210663,
+    "neu": 0.45186218274984113,
+    "pos": 0.3468302252290925
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.8656864761288245,
+      "neg": 0.0,
+      "neu": 0.488,
+      "pos": 0.512
+     },
+     "text": "This is a brilliant record."
+    },
+    {
+     "count": 4,
+     "multi": 0.3062552637623459,
+     "scores": {
+      "compound": 0.8327609288259749,
+      "neg": 0.0,
+      "neu": 0.536,
+      "pos": 0.464
+     },
+     "text": "The drums are crisp.\n\n"
+    },
+    {
+     "count": 7,
+     "multi": 0.3062552637623459,
+     "scores": {
+      "compound": -0.9999999002576174,
+      "neg": 0.583,
+      "neu": 0.417,
+      "pos": 0.0
+     },
+     "text": "The middle section drags and feels tedious."
+    },
+    {
+     "count": 6,
+     "multi": 0.2552127198019549,
+     "scores": {
+      "compound": -0.9999998830294463,
+      "neg": 0.5,
+      "neu": 0.5,
+      "pos": 0.0
+     },
+     "text": "It is not a disaster, though.\n\n"
+    },
+    {
+     "count": 6,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.9330215256383044,
+      "neg": 0.0,
+      "neu": 0.345,
+      "pos": 0.655
+     },
+     "text": "Overall, a wonderful and rewarding album."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "A dull opener.\n\nNothing here is memorable.",
+   "quotes": [],
+   "review": {
+    "compound": -0.06916606684014873,
+    "eval_sents": 2,
+    "neg": 0.3783184696936608,
+    "neu": 0.42085959618019025,
+    "pos": 0.20082193412614904
+   },
+   "sentences": [
+    {
+     "count": 3,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999999135205249,
+      "neg": 0.667,
+      "neu": 0.333,
+      "pos": 0.0
+     },
+     "text": "A dull opener.\n\n"
+    },
+    {
+     "count": 4,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.8327609288259749,
+      "neg": 0.0,
+      "neu": 0.536,
+      "pos": 0.464
+     },
+     "text": "Nothing here is memorable."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The record was released in 2010.\n\nIt has ten tracks.",
+   "quotes": [],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "The record was released in 2010.\n\n"
+    },
+    {
+     "count": 4,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "It has ten tracks."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "Burial returns with \"Untrue\". The title track is gorgeous, and critics called it \"a masterpiece of mood\".\n\nSome will find it bleak. I found it beautiful.",
+   "quotes": [
+    [
+     20,
+     28,
+     "\"Untrue\""
+    ],
+    [
+     81,
+     104,
+     "\"a masterpiece of mood\""
+    ]
+   ],
+   "review": {
+    "compound": 0.2377536798967679,
+    "eval_sents": 3,
+    "neg": 0.0,
+    "neu": 0.575874562178127,
+    "pos": 0.42412543782187295
+   },
+   "sentences": [
+    {
+     "count": 3,
+     "multi": 0.6756756756756757,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "Burial returns with \"Untrue\"."
+    },
+    {
+     "count": 13,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.7895302019728736,
+      "neg": 0.0,
+      "neu": 0.5866372239747634,
+      "pos": 0.4133627760252366
+     },
+     "text": "The title track is gorgeous, and critics called it \"a masterpiece of mood\".\n\n"
+    },
+    {
+     "count": 5,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.6599563307729222,
+      "neg": 0.0,
+      "neu": 0.69,
+      "pos": 0.31
+     },
+     "text": "Some will find it bleak."
+    },
+    {
+     "count": 4,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.9038009299231807,
+      "neg": 0.0,
+      "neu": 0.417,
+      "pos": 0.583
+     },
+     "text": "I found it beautiful."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "Great.",
+   "quotes": [],
+   "review": {
+    "compound": 0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 1.0
+   },
+   "sentences": [
+    {
+     "count": 1,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.999999921430462,
+      "neg": 0.0,
+      "neu": 0.0,
+      "pos": 1.0
+     },
+     "text": "Great."
+    }
+   ],
+   "variant": "with_names"
+  }
+ ],
+ "sentences": [
+  {
+   "input": "This is a brilliant record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.18739622267820166,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.48799999999999993,
+    "pos": 0.512
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.8656864761288245,
+      "neg": 0.0,
+      "neu": 0.488,
+      "pos": 0.512
+     },
+     "text": "This is a brilliant record."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "This is not a brilliant record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.17481135126014508,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.543,
+    "pos": 0.457
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.8273590936371636,
+      "neg": 0.0,
+      "neu": 0.543,
+      "pos": 0.457
+     },
+     "text": "This is not a brilliant record."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "This isn't a brilliant record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.18739622267820166,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.48799999999999993,
+    "pos": 0.512
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.8656864761288245,
+      "neg": 0.0,
+      "neu": 0.488,
+      "pos": 0.512
+     },
+     "text": "This isn't a brilliant record."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The album never feels dull.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.5,
+    "neu": 0.5,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999998830294463,
+      "neg": 0.5,
+      "neu": 0.5,
+      "pos": 0.0
+     },
+     "text": "The album never feels dull."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "This is a very brilliant record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.17481135126014508,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.543,
+    "pos": 0.457
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.8273590936371636,
+      "neg": 0.0,
+      "neu": 0.543,
+      "pos": 0.457
+     },
+     "text": "This is a very brilliant record."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "This is an extremely dull record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.444,
+    "neu": 0.556,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999998680564204,
+      "neg": 0.444,
+      "neu": 0.556,
+      "pos": 0.0
+     },
+     "text": "This is an extremely dull record."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "This is a slightly dull record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.444,
+    "neu": 0.556,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999998680564204,
+      "neg": 0.444,
+      "neu": 0.556,
+      "pos": 0.0
+     },
+     "text": "This is a slightly dull record."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "It is sort of good.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.18739622267820172,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.488,
+    "pos": 0.512
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.8656864761288245,
+      "neg": 0.0,
+      "neu": 0.488,
+      "pos": 0.512
+     },
+     "text": "It is sort of good."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "It is kind of boring.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.5,
+    "neu": 0.5,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": -0.9999998830294463,
+      "neg": 0.5,
+      "neu": 0.5,
+      "pos": 0.0
+     },
+     "text": "It is kind of boring."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The track is good but the remix is terrible.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.14136125778768585,
+    "eval_sents": 1,
+    "neg": 0.422,
+    "neu": 0.422,
+    "pos": 0.157
+   },
+   "sentences": [
+    {
+     "count": 9,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.6894332691374249,
+      "neg": 0.422,
+      "neu": 0.422,
+      "pos": 0.157
+     },
+     "text": "The track is good but the remix is terrible."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The opener \"Night Drive\" is a highlight.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [
+    [
+     11,
+     24,
+     "\"Night Drive\""
+    ]
+   ],
+   "review": {
+    "compound": 0.1752808895627331,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.541,
+    "pos": 0.459
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.5665722379603401,
+     "scores": {
+      "compound": 0.8289196463979379,
+      "neg": 0.0,
+      "neu": 0.541,
+      "pos": 0.459
+     },
+     "text": "The opener \"Night Drive\" is a highlight."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "He calls the record \"boring\" in interviews.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [
+    [
+     20,
+     28,
+     "\"boring\""
+    ]
+   ],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "He calls the record \"boring\" in interviews."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The label describes it as \"a deep and wonderful trip\".",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [
+    [
+     26,
+     53,
+     "\"a deep and wonderful trip\""
+    ]
+   ],
+   "review": {
+    "compound": 0.1123774533504366,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.7546666666666667,
+    "pos": 0.24533333333333335
+   },
+   "sentences": [
+    {
+     "count": 10,
+     "multi": 0.38281907970293244,
+     "scores": {
+      "compound": 0.5322473553877368,
+      "neg": 0.0,
+      "neu": 0.7546666666666667,
+      "pos": 0.24533333333333335
+     },
+     "text": "The label describes it as \"a deep and wonderful trip\"."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "She said \"this is the worst and most tedious thing I have heard all year and I hate it\".",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [
+    [
+     9,
+     87,
+     "\"this is the worst and most tedious thing I have heard all year and I hate it\""
+    ]
+   ],
+   "review": {
+    "compound": -0.6231688610816497,
+    "eval_sents": 2,
+    "neg": 0.39579250533920995,
+    "neu": 0.6042074946607899,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 15,
+     "multi": 0.2552127198019549,
+     "scores": {
+      "compound": -0.9999998233379936,
+      "neg": 0.3289781420765027,
+      "neu": 0.6710218579234972,
+      "pos": 0.0
+     },
+     "text": "She said \"this is the worst and most tedious thing I have heard all year"
+    },
+    {
+     "count": 4,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": -0.9999999073169029,
+      "neg": 0.625,
+      "neu": 0.375,
+      "pos": 0.0
+     },
+     "text": "and I hate it\"."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The so-called 'classic' is overrated.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [
+    [
+     14,
+     23,
+     "'classic'"
+    ]
+   ],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "The so-called 'classic' is overrated."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "It's the producer's best work since the '90s.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.14573973767876983,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.656,
+    "pos": 0.344
+   },
+   "sentences": [
+    {
+     "count": 9,
+     "multi": 0.3062552637623459,
+     "scores": {
+      "compound": 0.7104276200625044,
+      "neg": 0.0,
+      "neu": 0.656,
+      "pos": 0.344
+     },
+     "text": "It's the producer's best work since the '90s."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The 12\" version is superb.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.18739622267820172,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.488,
+    "pos": 0.512
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.38281907970293244,
+     "scores": {
+      "compound": 0.8656864761288245,
+      "neg": 0.0,
+      "neu": 0.488,
+      "pos": 0.512
+     },
+     "text": "The 12\" version is superb."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "Burial delivers a stunning album.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.22785441774517595,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.306,
+    "pos": 0.694
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.9458495214589924,
+      "neg": 0.0,
+      "neu": 0.306,
+      "pos": 0.694
+     },
+     "text": "Burial delivers a stunning album."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The album is stunning.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.203050283258757,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.417,
+    "pos": 0.583
+   },
+   "sentences": [
+    {
+     "count": 4,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.9038009299231807,
+      "neg": 0.0,
+      "neu": 0.417,
+      "pos": 0.583
+     },
+     "text": "The album is stunning."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The reverb is stunning.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.203050283258757,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.417,
+    "pos": 0.583
+   },
+   "sentences": [
+    {
+     "count": 4,
+     "multi": 0.2552127198019549,
+     "scores": {
+      "compound": 0.9038009299231807,
+      "neg": 0.0,
+      "neu": 0.417,
+      "pos": 0.583
+     },
+     "text": "The reverb is stunning."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The texture feels wonderful and the structure is weak.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.0633602082438554,
+    "eval_sents": 1,
+    "neg": 0.263,
+    "neu": 0.4610000000000001,
+    "pos": 0.276
+   },
+   "sentences": [
+    {
+     "count": 9,
+     "multi": 0.2552127198019549,
+     "scores": {
+      "compound": -0.24076678835169044,
+      "neg": 0.263,
+      "neu": 0.461,
+      "pos": 0.276
+     },
+     "text": "The texture feels wonderful and the structure is weak."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "THIS IS AMAZING!",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.22393087482003585,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.323,
+    "pos": 0.677
+   },
+   "sentences": [
+    {
+     "count": 3,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.9404838381108155,
+      "neg": 0.0,
+      "neu": 0.323,
+      "pos": 0.677
+     },
+     "text": "THIS IS AMAZING!"
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "A dull, lifeless, tedious mess.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.9410000000000001,
+    "neu": 0.059,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.2552127198019549,
+     "scores": {
+      "compound": -0.9999999406172925,
+      "neg": 0.941,
+      "neu": 0.059,
+      "pos": 0.0
+     },
+     "text": "A dull, lifeless, tedious mess."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "Without doubt the best release of the year.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.1543444938135047,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.625,
+    "pos": 0.375
+   },
+   "sentences": [
+    {
+     "count": 8,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.7491805767712829,
+      "neg": 0.0,
+      "neu": 0.625,
+      "pos": 0.375
+     },
+     "text": "Without doubt the best release of the year."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "It is at least interesting.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.13548026893575682,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.69,
+    "pos": 0.31000000000000005
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.6599563307729222,
+      "neg": 0.0,
+      "neu": 0.69,
+      "pos": 0.31
+     },
+     "text": "It is at least interesting."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The beats are hard.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 4,
+     "multi": 0.3062552637623459,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "The beats are hard."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "The record was released in 2010.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "The record was released in 2010."
+    }
+   ],
+   "variant": "no_names"
+  },
+  {
+   "input": "",
+   "polarity_plain": {
+    "compound": 0.008951340908620802,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [],
+   "variant": "no_names"
+  },
+  {
+   "input": "This is a brilliant record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.18739622267820166,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.48799999999999993,
+    "pos": 0.512
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.8656864761288245,
+      "neg": 0.0,
+      "neu": 0.488,
+      "pos": 0.512
+     },
+     "text": "This is a brilliant record."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "This is not a brilliant record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.17481135126014508,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.543,
+    "pos": 0.457
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.8273590936371636,
+      "neg": 0.0,
+      "neu": 0.543,
+      "pos": 0.457
+     },
+     "text": "This is not a brilliant record."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "This isn't a brilliant record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.18739622267820166,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.48799999999999993,
+    "pos": 0.512
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.8656864761288245,
+      "neg": 0.0,
+      "neu": 0.488,
+      "pos": 0.512
+     },
+     "text": "This isn't a brilliant record."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The album never feels dull.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.5,
+    "neu": 0.5,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999998830294463,
+      "neg": 0.5,
+      "neu": 0.5,
+      "pos": 0.0
+     },
+     "text": "The album never feels dull."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "This is a very brilliant record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.17481135126014508,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.543,
+    "pos": 0.457
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.8273590936371636,
+      "neg": 0.0,
+      "neu": 0.543,
+      "pos": 0.457
+     },
+     "text": "This is a very brilliant record."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "This is an extremely dull record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.444,
+    "neu": 0.556,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999998680564204,
+      "neg": 0.444,
+      "neu": 0.556,
+      "pos": 0.0
+     },
+     "text": "This is an extremely dull record."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "This is a slightly dull record.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.444,
+    "neu": 0.556,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999998680564204,
+      "neg": 0.444,
+      "neu": 0.556,
+      "pos": 0.0
+     },
+     "text": "This is a slightly dull record."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "It is sort of good.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.18739622267820172,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.488,
+    "pos": 0.512
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.8656864761288245,
+      "neg": 0.0,
+      "neu": 0.488,
+      "pos": 0.512
+     },
+     "text": "It is sort of good."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "It is kind of boring.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.5,
+    "neu": 0.5,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": -0.9999998830294463,
+      "neg": 0.5,
+      "neu": 0.5,
+      "pos": 0.0
+     },
+     "text": "It is kind of boring."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The track is good but the remix is terrible.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.14136125778768585,
+    "eval_sents": 1,
+    "neg": 0.422,
+    "neu": 0.422,
+    "pos": 0.157
+   },
+   "sentences": [
+    {
+     "count": 9,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.6894332691374249,
+      "neg": 0.422,
+      "neu": 0.422,
+      "pos": 0.157
+     },
+     "text": "The track is good but the remix is terrible."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The opener \"Night Drive\" is a highlight.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [
+    [
+     11,
+     24,
+     "\"Night Drive\""
+    ]
+   ],
+   "review": {
+    "compound": 0.1752808895627331,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.541,
+    "pos": 0.459
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.5665722379603401,
+     "scores": {
+      "compound": 0.8289196463979379,
+      "neg": 0.0,
+      "neu": 0.541,
+      "pos": 0.459
+     },
+     "text": "The opener \"Night Drive\" is a highlight."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "He calls the record \"boring\" in interviews.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [
+    [
+     20,
+     28,
+     "\"boring\""
+    ]
+   ],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "He calls the record \"boring\" in interviews."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The label describes it as \"a deep and wonderful trip\".",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [
+    [
+     26,
+     53,
+     "\"a deep and wonderful trip\""
+    ]
+   ],
+   "review": {
+    "compound": 0.1123774533504366,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.7546666666666667,
+    "pos": 0.24533333333333335
+   },
+   "sentences": [
+    {
+     "count": 10,
+     "multi": 0.38281907970293244,
+     "scores": {
+      "compound": 0.5322473553877368,
+      "neg": 0.0,
+      "neu": 0.7546666666666667,
+      "pos": 0.24533333333333335
+     },
+     "text": "The label describes it as \"a deep and wonderful trip\"."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "She said \"this is the worst and most tedious thing I have heard all year and I hate it\".",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [
+    [
+     9,
+     87,
+     "\"this is the worst and most tedious thing I have heard all year and I hate it\""
+    ]
+   ],
+   "review": {
+    "compound": -0.6231688610816497,
+    "eval_sents": 2,
+    "neg": 0.39579250533920995,
+    "neu": 0.6042074946607899,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 15,
+     "multi": 0.2552127198019549,
+     "scores": {
+      "compound": -0.9999998233379936,
+      "neg": 0.3289781420765027,
+      "neu": 0.6710218579234972,
+      "pos": 0.0
+     },
+     "text": "She said \"this is the worst and most tedious thing I have heard all year"
+    },
+    {
+     "count": 4,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": -0.9999999073169029,
+      "neg": 0.625,
+      "neu": 0.375,
+      "pos": 0.0
+     },
+     "text": "and I hate it\"."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The so-called 'classic' is overrated.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [
+    [
+     14,
+     23,
+     "'classic'"
+    ]
+   ],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "The so-called 'classic' is overrated."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "It's the producer's best work since the '90s.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.14573973767876983,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.656,
+    "pos": 0.344
+   },
+   "sentences": [
+    {
+     "count": 9,
+     "multi": 0.3062552637623459,
+     "scores": {
+      "compound": 0.7104276200625044,
+      "neg": 0.0,
+      "neu": 0.656,
+      "pos": 0.344
+     },
+     "text": "It's the producer's best work since the '90s."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The 12\" version is superb.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.18739622267820172,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.488,
+    "pos": 0.512
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.38281907970293244,
+     "scores": {
+      "compound": 0.8656864761288245,
+      "neg": 0.0,
+      "neu": 0.488,
+      "pos": 0.512
+     },
+     "text": "The 12\" version is superb."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "Burial delivers a stunning album.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.22785441774517592,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.306,
+    "pos": 0.694
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.9009009009009009,
+     "scores": {
+      "compound": 0.9458495214589924,
+      "neg": 0.0,
+      "neu": 0.306,
+      "pos": 0.694
+     },
+     "text": "Burial delivers a stunning album."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The album is stunning.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.203050283258757,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.417,
+    "pos": 0.583
+   },
+   "sentences": [
+    {
+     "count": 4,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.9038009299231807,
+      "neg": 0.0,
+      "neu": 0.417,
+      "pos": 0.583
+     },
+     "text": "The album is stunning."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The reverb is stunning.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.203050283258757,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.417,
+    "pos": 0.583
+   },
+   "sentences": [
+    {
+     "count": 4,
+     "multi": 0.2552127198019549,
+     "scores": {
+      "compound": 0.9038009299231807,
+      "neg": 0.0,
+      "neu": 0.417,
+      "pos": 0.583
+     },
+     "text": "The reverb is stunning."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The texture feels wonderful and the structure is weak.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.0633602082438554,
+    "eval_sents": 1,
+    "neg": 0.263,
+    "neu": 0.4610000000000001,
+    "pos": 0.276
+   },
+   "sentences": [
+    {
+     "count": 9,
+     "multi": 0.2552127198019549,
+     "scores": {
+      "compound": -0.24076678835169044,
+      "neg": 0.263,
+      "neu": 0.461,
+      "pos": 0.276
+     },
+     "text": "The texture feels wonderful and the structure is weak."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "THIS IS AMAZING!",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.22393087482003585,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.323,
+    "pos": 0.677
+   },
+   "sentences": [
+    {
+     "count": 3,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.9404838381108155,
+      "neg": 0.0,
+      "neu": 0.323,
+      "pos": 0.677
+     },
+     "text": "THIS IS AMAZING!"
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "A dull, lifeless, tedious mess.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": -0.5289804052442688,
+    "eval_sents": 1,
+    "neg": 0.9410000000000001,
+    "neu": 0.059,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.2552127198019549,
+     "scores": {
+      "compound": -0.9999999406172925,
+      "neg": 0.941,
+      "neu": 0.059,
+      "pos": 0.0
+     },
+     "text": "A dull, lifeless, tedious mess."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "Without doubt the best release of the year.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.1543444938135047,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.625,
+    "pos": 0.375
+   },
+   "sentences": [
+    {
+     "count": 8,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": 0.7491805767712829,
+      "neg": 0.0,
+      "neu": 0.625,
+      "pos": 0.375
+     },
+     "text": "Without doubt the best release of the year."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "It is at least interesting.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.13548026893575682,
+    "eval_sents": 1,
+    "neg": 0.0,
+    "neu": 0.69,
+    "pos": 0.31000000000000005
+   },
+   "sentences": [
+    {
+     "count": 5,
+     "multi": 0.19117057663067788,
+     "scores": {
+      "compound": 0.6599563307729222,
+      "neg": 0.0,
+      "neu": 0.69,
+      "pos": 0.31
+     },
+     "text": "It is at least interesting."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The beats are hard.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 4,
+     "multi": 0.3062552637623459,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "The beats are hard."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "The record was released in 2010.",
+   "polarity_plain": {
+    "compound": -0.9999989527656478,
+    "neg": 0.0,
+    "neu": 1.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [
+    {
+     "count": 6,
+     "multi": 0.5104254396039098,
+     "scores": {
+      "compound": -0.9999989527656478,
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0
+     },
+     "text": "The record was released in 2010."
+    }
+   ],
+   "variant": "with_names"
+  },
+  {
+   "input": "",
+   "polarity_plain": {
+    "compound": 0.008951340908620802,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "quotes": [],
+   "review": {
+    "compound": 0.0,
+    "eval_sents": 0,
+    "neg": 0.0,
+    "neu": 0.0,
+    "pos": 0.0
+   },
+   "sentences": [],
+   "variant": "with_names"
+  }
+ ]
+}

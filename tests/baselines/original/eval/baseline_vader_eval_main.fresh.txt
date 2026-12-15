@@ -1,0 +1,15 @@
+
+=== Baseline VADER evaluation on the 300 gold reviews ===
+Spearman’s ρ :  0.2407
+Kendall  τ   :  0.1692
+Pearson   r  :  0.1019
+RMSE         :  0.7046
+MAE          :  0.6301
+R²           : -6.2373
+neg_recall   :  0.1667
+pos_recall   :  0.8731
+Saturation   :  50.33%  (|doc compound| ≥ 0.95)
+Tie-rate     :   0.18%  (|Δ doc compound| < 0.0001)
+Sentence-sat :   0.15%  (|sent compound| ≥ 0.95)
+ per-doc sat : median= 0.00%  IQR=[ 0.00%,  0.00%]
+

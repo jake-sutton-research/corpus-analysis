@@ -1,0 +1,19 @@
+[OK] matched rows: 297
+COARSE Fisher  : τ=0.3017 at k=1.2, m=7.0
+[INFO] No bias family met the coarse selection criterion; proceeding with Fisher only.
+
+=== Full-data FINE winners ===
+Fisher        : τ=0.3036  95% CI [0.2189, 0.3852]  (k=1.09, m=6.6)
+
+=== Random split (seed=123, test_fraction=0.20) ===
+Train n=238, Test n=59
+Fisher  test τ = 0.2207  (k=1.75, m=6.6)
+
+=== Repeated k-fold CV — families: fisher ===
+folds=5, repeats=5
+Fisher mean τ = 0.3031
+
+=== Final decision ===
+=> Choose Fisher (scale-only). CV does not show a robust lift for any selected bias.
+Deploy:
+  adjusted = tanh(atanh(c) * sigmoid(1.090*(es-6.6)))

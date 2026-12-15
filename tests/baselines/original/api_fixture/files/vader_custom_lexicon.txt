@@ -1,0 +1,17 @@
+acoustic	0.000	attenuator
+album	0.000	attenuator
+appropriately	0.000	attenuator
+feel	0.000	attenuator
+important	0.000	negator
+intensely	0.400
+just	0.000	negator
+make	0.000	intensifier
+more	-3.100
+most	0.000	attenuator
+music	0.000	intensifier
+new	-1.400
+rattle	0.000	intensifier
+riff	0.000	negator
+sound	0.000	attenuator
+trio	3.100
+video	0.000	attenuator

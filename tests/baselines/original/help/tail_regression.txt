@@ -1,0 +1,63 @@
+usage: tail_regression.py [-h] [--kfold KFOLD] [--seed SEED]
+                          [--dmse_pairs DMSE_PAIRS] [--mag_seed MAG_SEED]
+                          [--w_rmse W_RMSE] [--w_mae W_MAE] [--w_q W_Q]
+                          [--w_tailgap W_TAILGAP]
+                          [--spread_target SPREAD_TARGET]
+                          [--spread_lambda SPREAD_LAMBDA]
+                          [--kpair_target KPAIR_TARGET]
+                          [--kpair_lambda KPAIR_LAMBDA]
+                          [--cal_lambda CAL_LAMBDA] [--reg_lambda REG_LAMBDA]
+                          [--lambda_u_sym LAMBDA_U_SYM]
+                          [--lambda_tail_tie LAMBDA_TAIL_TIE] [--freeze_pcb]
+                          [--init_pcb_c INIT_PCB_C]
+                          [--init_pcb_mc INIT_PCB_MC]
+                          [--init_pcb_me INIT_PCB_ME]
+                          [--init_c_tail INIT_C_TAIL]
+                          [--init_m_mid INIT_M_MID] [--init_m_pos INIT_M_POS]
+                          [--init_m_neg INIT_M_NEG] [--init_a INIT_A]
+                          [--export EXPORT] [--dump_cv_preds DUMP_CV_PREDS]
+                          [--legacy_pcb_c LEGACY_PCB_C]
+                          [--legacy_pcb_mc LEGACY_PCB_MC]
+                          [--legacy_pcb_me LEGACY_PCB_ME]
+                          [--legacy_a LEGACY_A] [--legacy_b LEGACY_B]
+
+JOINT (Option A+): pcb + asymmetric tail(piecewise) + tied affine + u-symmetry
+penalty.
+
+options:
+  -h, --help            show this help message and exit
+  --kfold KFOLD
+  --seed SEED
+  --dmse_pairs DMSE_PAIRS
+  --mag_seed MAG_SEED
+  --w_rmse W_RMSE
+  --w_mae W_MAE
+  --w_q W_Q
+  --w_tailgap W_TAILGAP
+  --spread_target SPREAD_TARGET
+  --spread_lambda SPREAD_LAMBDA
+  --kpair_target KPAIR_TARGET
+  --kpair_lambda KPAIR_LAMBDA
+  --cal_lambda CAL_LAMBDA
+  --reg_lambda REG_LAMBDA
+  --lambda_u_sym LAMBDA_U_SYM
+                        Weight for |u|-tail symmetry penalty (higher→more
+                        symmetry).
+  --lambda_tail_tie LAMBDA_TAIL_TIE
+                        Soft tie between m_pos and m_neg in log-space.
+  --freeze_pcb          Hold pcb at legacy (c=0.71, mc=0.547, me=1.0)
+  --init_pcb_c INIT_PCB_C
+  --init_pcb_mc INIT_PCB_MC
+  --init_pcb_me INIT_PCB_ME
+  --init_c_tail INIT_C_TAIL
+  --init_m_mid INIT_M_MID
+  --init_m_pos INIT_M_POS
+  --init_m_neg INIT_M_NEG
+  --init_a INIT_A
+  --export EXPORT
+  --dump_cv_preds DUMP_CV_PREDS
+  --legacy_pcb_c LEGACY_PCB_C
+  --legacy_pcb_mc LEGACY_PCB_MC
+  --legacy_pcb_me LEGACY_PCB_ME
+  --legacy_a LEGACY_A
+  --legacy_b LEGACY_B

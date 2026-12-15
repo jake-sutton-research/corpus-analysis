@@ -1,0 +1,32 @@
+[1/25] new                → UPDATE -1.4 (None)
+[2/25] more               → KEEP None (None)
+[3/25] good               → KEEP 3.5 (None)
+[4/25] acoustic           → UPDATE 0.0 (attenuator)
+[RETRY 1] important: Expecting value: line 1 column 1 (char 0) — retrying in 2s
+[5/25] important          → UPDATE 0.0 (negator)
+[6/25] more               → UPDATE -3.1 (None)
+[RETRY 1] most: Expecting value: line 1 column 1 (char 0) — retrying in 2s
+[7/25] most               → UPDATE 0.0 (attenuator)
+[8/25] just               → UPDATE 0.0 (negator)
+[RETRY 1] intensely: Expecting value: line 1 column 1 (char 0) — retrying in 2s
+[9/25] intensely          → UPDATE 0.4 (None)
+[10/25] appropriately      → UPDATE 0.0 (attenuator)
+[11/25] track              → UPDATE None (None)
+[RETRY 1] music: Expecting value: line 1 column 1 (char 0) — retrying in 2s
+[12/25] music              → UPDATE 0.0 (intensifier)
+[13/25] sound              → UPDATE 0.0 (attenuator)
+[14/25] video              → UPDATE 0.0 (attenuator)
+[15/25] riff               → UPDATE 0.0 (negator)
+[16/25] make               → UPDATE 0.0 (intensifier)
+[17/25] have               → KEEP -3.8 (None)
+[18/25] feel               → UPDATE 0.0 (attenuator)
+[19/25] rattle             → UPDATE 0.0 (intensifier)
+[20/25] forget             → KEEP None (None)
+[21/25] track              → KEEP -1.2 (None)
+[RETRY 1] music: Expecting value: line 1 column 1 (char 0) — retrying in 2s
+[22/25] music              → UPDATE None (intensifier)
+[RETRY 1] album: Expecting value: line 1 column 1 (char 0) — retrying in 2s
+[23/25] album              → UPDATE 0.0 (attenuator)
+[24/25] trio               → UPDATE 3.1 (None)
+[25/25] organ              → KEEP None (None)
+Custom VADER lexicon written to cache/vader_custom_lexicon.txt with 17 entries.
