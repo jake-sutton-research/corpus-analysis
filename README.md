@@ -340,13 +340,9 @@ CORPUS_ANALYSIS_LEGACY=1 python -m corpus_analysis.evaluation.quick_eval
 
 ## Project Significance
 
-This project explores the design of a measurement pipeline for evaluative language in a specialised register.
+The pipeline is not specific to music criticism. Mining a lexicon from a corpus, re-scoring it in context, calibrating against human scores and testing the result at group level is a route to measuring evaluation in any specialised register.
 
-Its central contribution is the integration of corpus-derived lexicon construction, structure-aware sentence weighting, quotation handling, calibration against human scores and group-level statistical testing into a single workflow, applied to more than twenty years of criticism from one publication.
-
-Rather than treating sentiment analysis as the application of a ready-made tool, it approaches measurement as something to be built for the material, tested against human readers, and reported with its limits.
-
-The project provides a foundation for further investigation into gender and critical reception, domain adaptation of lexicon-based sentiment analysis, and the validation of computational measures in the digital humanities.
+The analysis is reported with its measurement quality stated alongside it, so it can be extended or challenged on its own terms: a second publication, a held-out set of human scores, or a different analyser.
 
 ## Author
 
